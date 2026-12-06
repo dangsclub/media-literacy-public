@@ -22,23 +22,23 @@
         {
           "tag": "ELEMENTARY",
           "title": "초등학교",
-          "description": "초등학교 교육자료 구성과 이용 안내",
-          "linkLabel": "안내 페이지 보기",
-          "href": "/school/elementary/guide.html"
+          "description": "초등학교 공통 기본안과 학년군별 자료 구성 및 배포 현황",
+          "linkLabel": "학교급별 자료 보기",
+          "href": "/school/elementary/materials.html"
         },
         {
           "tag": "MIDDLE SCHOOL",
           "title": "중학교",
-          "description": "중학교 공통 기본안·학년별 심화안 구성과 이용 안내",
-          "linkLabel": "안내 페이지 보기",
-          "href": "/school/middle/guide.html"
+          "description": "중학교 공통 기본안과 중1·중2·중3 심화안 자료 구성 및 배포 현황",
+          "linkLabel": "학교급별 자료 보기",
+          "href": "/school/middle/materials.html"
         },
         {
           "tag": "HIGH SCHOOL",
           "title": "고등학교",
-          "description": "고등학교 공통 기본안·학년별 심화안 구성과 이용 안내",
-          "linkLabel": "안내 페이지 보기",
-          "href": "/school/high-school/guide.html"
+          "description": "고등학교 공통 기본안과 고1·고2·고3 심화안 자료 구성 및 배포 현황",
+          "linkLabel": "학교급별 자료 보기",
+          "href": "/school/high-school/materials.html"
         }
       ]
     }
