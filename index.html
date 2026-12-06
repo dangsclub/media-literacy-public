@@ -157,61 +157,6 @@
     </div>
   </footer>
 
-  <script>
-    const menuTriggers = Array.from(document.querySelectorAll('.nav-trigger'));
-
-    function closeMenus(except) {
-      menuTriggers.forEach((trigger) => {
-        const menu = document.getElementById(trigger.getAttribute('aria-controls'));
-        if (trigger !== except) {
-          trigger.setAttribute('aria-expanded', 'false');
-          menu.hidden = true;
-        }
-      });
-    }
-
-    menuTriggers.forEach((trigger) => {
-      trigger.addEventListener('click', () => {
-        const menu = document.getElementById(trigger.getAttribute('aria-controls'));
-        const willOpen = trigger.getAttribute('aria-expanded') !== 'true';
-        closeMenus(trigger);
-        trigger.setAttribute('aria-expanded', String(willOpen));
-        menu.hidden = !willOpen;
-      });
-    });
-
-    document.addEventListener('click', (event) => {
-      if (!event.target.closest('.nav-dropdown')) closeMenus();
-    });
-
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') {
-        closeMenus();
-        const focused = document.activeElement;
-        if (focused && focused.classList.contains('nav-trigger')) focused.blur();
-      }
-    });
-
-    const searchForm = document.getElementById('searchForm');
-    const searchInput = document.getElementById('searchInput');
-    const cards = Array.from(document.querySelectorAll('.resource-card'));
-
-    function filterCards(keyword) {
-      const q = keyword.trim().toLowerCase();
-      cards.forEach((card) => {
-        const title = card.querySelector('.card-title').textContent.toLowerCase();
-        const extra = (card.dataset.keywords || '').toLowerCase();
-        const matched = !q || title.includes(q) || extra.includes(q);
-        card.style.display = matched ? '' : 'none';
-      });
-    }
-
-    searchInput.addEventListener('input', (e) => filterCards(e.target.value));
-    searchForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      filterCards(searchInput.value);
-    });
-  </script>
-<script src="/assets/header.js"></script>
+  <script src="/assets/header.js"></script>
 </body>
 </html>
