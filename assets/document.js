@@ -1,8 +1,8 @@
 const params = new URLSearchParams(location.search);
 const file = params.get("file");
-const highSchoolPattern = /^resources\\/high-school\\/high_school_(common|grade[123])_(course_plan|lesson_plans|worksheets|rubrics)\\.md$/;
-const topicPattern = /^resources\\/topic-based-education\\/(broadcast-program-production|video-content-production)\\/(운영안_및_홍보기획|수업계획서|수업지도안|교수활동지|학생활동지|평가자료_교수자용|평가자료_학생용)\\.md$/;
-const projectPattern = /^project\\/(프로젝트소개|개발체계와기준|자료이용안내)\\.md$/;
+const highSchoolPattern = /^resources\/high-school\/high_school_(common|grade[123])_(course_plan|lesson_plans|worksheets|rubrics)\.md$/;
+const topicPattern = /^resources\/topic-based-education\/(broadcast-program-production|video-content-production)\/(운영안_및_홍보기획|수업계획서|수업지도안|교수활동지|학생활동지|평가자료_교수자용|평가자료_학생용)\.md$/;
+const projectPattern = /^project\/(프로젝트소개|개발체계와기준|자료이용안내)\.md$/;
 const allowed = file && (highSchoolPattern.test(file) || topicPattern.test(file) || projectPattern.test(file));
 const titleMap = {course_plan:"교육과정 및 운영안",lesson_plans:"차시별 수업지도안",worksheets:"학생 활동지",rubrics:"평가 루브릭"};
 const levelMap = {common:"고등학교 공통 기본안",grade1:"고등학교 1학년 심화안",grade2:"고등학교 2학년 심화안",grade3:"고등학교 3학년 심화안"};
