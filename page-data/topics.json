@@ -1,0 +1,40 @@
+{
+  "title": "주제별교육",
+  "eyebrow": "TOPIC-BASED EDUCATION",
+  "description": "공통 미디어 리터러시 역량을 바탕으로 미디어 형식과 제작 활동을 깊이 있게 탐구하는 프로젝트형 교육과정입니다.",
+  "breadcrumb": [
+    {
+      "label": "홈",
+      "href": "/"
+    },
+    {
+      "label": "교육 분야"
+    },
+    {
+      "label": "주제별교육"
+    }
+  ],
+  "intro": "현재 공개된 주제별 교육과정은 아래 두 과정입니다. 두 과정 모두 프로젝트 개발수업형을 바탕으로 토의와 협업을 적극 반영하며, 운영안 및 홍보기획부터 교수자용·학습자용 평가자료까지 제공합니다.",
+  "sections": [
+    {
+      "title": "공개 교육과정",
+      "cards": [
+        {
+          "tag": "01 · PROJECT-BASED COURSE",
+          "title": "방송프로그램 제작",
+          "description": "팀별 토의와 협업을 통해 방송프로그램을 기획하고 제작하는 프로젝트형 교육과정",
+          "linkLabel": "교육과정 살펴보기",
+          "href": "/topic-based/broadcast-program-production/index.html"
+        },
+        {
+          "tag": "02 · PROJECT-BASED COURSE",
+          "title": "영상콘텐츠 기획·제작",
+          "description": "플랫폼과 시청자를 고려해 영상콘텐츠를 기획하고 제작하는 프로젝트형 교육과정",
+          "linkLabel": "교육과정 살펴보기",
+          "href": "/topic-based/video-content-production/index.html"
+        }
+      ]
+    }
+  ],
+  "footerTitle": "미디어 리터러시 교육 자료실"
+}
