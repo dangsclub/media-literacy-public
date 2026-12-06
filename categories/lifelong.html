@@ -1,31 +1,22 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>성인 평생교육 | 미디어 리터러시 자료실</title><link rel="stylesheet" href="/assets/archive.css"></head><body><div id="shared-site-header"></div><div class="wrap"><div class="crumb"><a href="/">홈</a>　›　성인 평생교육</div></div><section class="hero"><div class="wrap"><div class="eyebrow">RESOURCE CATEGORY</div><h1>성인 평생교육</h1><p>성인·중장년·고령층의 생활 맥락을 반영한 자료를 준비하고 있습니다.</p></div></section><main class="main"><div class="wrap"><div class="grid"><a class="card" href="/"><span class="tag">PREPARING</span><h2>자료 준비 중</h2><p>뉴스·플랫폼·디지털 정보·온라인 소통 중심의 교육 자료</p></a></div></div></main><footer class="foot"><div class="wrap">미디어 리터러시 교육 자료실</div></footer><script>
-(() => {
-  const triggers = Array.from(document.querySelectorAll('.nav-trigger'));
-  function closeMenus(except) {
-    triggers.forEach((trigger) => {
-      const menu = document.getElementById(trigger.getAttribute('aria-controls'));
-      if (trigger !== except) {
-        trigger.setAttribute('aria-expanded', 'false');
-        if (menu) menu.hidden = true;
-      }
-    });
-  }
-  triggers.forEach((trigger) => {
-    trigger.addEventListener('click', () => {
-      const menu = document.getElementById(trigger.getAttribute('aria-controls'));
-      const willOpen = trigger.getAttribute('aria-expanded') !== 'true';
-      closeMenus(trigger);
-      trigger.setAttribute('aria-expanded', String(willOpen));
-      if (menu) menu.hidden = !willOpen;
-    });
-  });
-  document.addEventListener('click', (event) => {
-    if (!event.target.closest('.nav-dropdown')) closeMenus();
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeMenus();
-  });
-})();
-</script>
-<script src="/assets/header.js"></script>
-</body></html>
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>평생교육 | 미디어 리터러시 자료실</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/archive.css">
+<style>
+.edu-intro{margin:22px 0;padding:18px 20px;background:var(--surface,#f6f7f8);border-radius:12px;line-height:1.8}
+.edu-section{margin:30px 0}.edu-section h2{font-size:1.3rem;margin:0 0 14px}
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.edu-card{display:block;border:1px solid var(--line,#ddd);border-radius:12px;padding:18px;background:var(--card,#fff);color:inherit;text-decoration:none}
+.edu-card h3{font-size:1.05rem;margin:0 0 8px}.edu-card p{font-size:.93rem;line-height:1.7;margin:0 0 10px}
+.edu-card .edu-link{font-size:.88rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.edu-note{font-size:.88rem;color:var(--muted,#666);line-height:1.7}
+.edu-tag{display:inline-block;font-size:.76rem;border:1px solid var(--line,#ccc);border-radius:999px;padding:3px 9px;margin-bottom:8px}
+.edu-links{display:flex;gap:10px;flex-wrap:wrap}.edu-links a{display:inline-block;border:1px solid var(--line,#ccc);border-radius:8px;padding:9px 12px;font-size:.9rem}
+@media(max-width:600px){.edu-card{padding:15px}}
+</style></head><body><div id="shared-site-header"></div><div class="wrap"><div class="crumb"><a href="/">홈</a>　›　교육 분야　›　평생교육</div></div><section class="hero"><div class="wrap"><div class="eyebrow">EDUCATION FIELD</div><h1>평생교육</h1><p>성인 학습자의 생활과 사회 참여 맥락에 맞춘 미디어 리터러시 교육 모듈을 살펴봅니다.</p></div></section><main class="main"><div class="wrap">
+<div class="edu-intro">성인 학습자의 생활·직업·문화·가족·지역사회 맥락을 고려한 미디어 리터러시 교육과정입니다. 기존 프로젝트에서 개발한 M1~M4 모듈을 주제별로 소개합니다. 현재 공개 사이트에는 모듈 개요와 관련 근거를 먼저 연결하며, 상세 배포 파일은 공개용 자료 정리 후 연결합니다.</div>
+<section class="edu-section"><h2>모듈별 교육 주제</h2><div class="edu-grid">
+<a class="edu-card" href="/library/institutions.html"><span class="edu-tag">M1 · 정보 확인</span><h3>건강정보 확인</h3><p>건강 관련 정보의 출처와 근거를 확인하고 신뢰성을 판단하는 활동</p><span class="edu-link">관련 기관 발행자료 보기 ↗</span></a>
+<a class="edu-card" href="/library/research.html"><span class="edu-tag">M2 · 광고 이해</span><h3>광고·협찬·추천 콘텐츠 읽기</h3><p>광고와 협찬, 추천 콘텐츠의 표현 방식과 정보 제공 목적을 구분해 살펴보는 활동</p><span class="edu-link">관련 연구문헌 보기 ↗</span></a>
+<a class="edu-card" href="/library/issues.html"><span class="edu-tag">M3 · AI 정보 판단</span><h3>생성형 AI 답변 검토</h3><p>AI가 제공한 답변의 사실성·근거·한계를 점검하는 활동</p><span class="edu-link">최근 이슈 자료 보기 ↗</span></a>
+<a class="edu-card" href="/library/institutions.html"><span class="edu-tag">M4 · 책임 있는 표현</span><h3>책임 있는 생활정보 콘텐츠 제작</h3><p>생활정보를 제작·공유할 때 출처, 개인정보, 대표성 및 공공성을 고려하는 활동</p><span class="edu-link">관련 기관 발행자료 보기 ↗</span></a>
+</div></section>
+<section class="edu-section"><h2>함께 보는 자료</h2><div class="edu-links"><a href="/library/research.html">연구문헌</a><a href="/library/institutions.html">기관 발행자료</a><a href="/library/issues.html">최근 이슈</a></div><p class="edu-note">M1~M4는 평생교육 분야의 모듈형 자료입니다. 기관·학습자 특성에 따라 운영 내용을 조정해야 하며, 실제 현장 적용과 교육효과 검증이 완료된 것으로 간주하지 않습니다.</p></section><div class="docnav"><a href="/">← 자료실 첫 화면</a></div></div></main><footer class="foot"><div class="wrap">미디어 리터러시 교육 자료실</div></footer><script src="/assets/header.js"></script></body></html>
