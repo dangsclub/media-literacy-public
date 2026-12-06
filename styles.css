@@ -715,3 +715,67 @@ a {
  .footer-inner{align-items:flex-start;flex-direction:column}
  .footer-credits,.footer-links{flex-wrap:wrap}
 }
+
+
+/* 메인 첫 화면: 기관 홈페이지형 와이드 배너 및 반응형 */
+.page-main>.container{max-width:1240px}
+.page-main{padding:26px 0 58px}
+.hero-banner{
+  width:100%;
+  min-height:390px;
+  grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);
+  gap:clamp(28px,5vw,72px);
+  padding:clamp(42px,6vw,76px) clamp(30px,6vw,82px);
+  border:0;
+  border-radius:4px;
+  background:linear-gradient(112deg,#0e2d55 0%,#174779 54%,#2869a6 100%);
+  box-shadow:none;
+}
+.hero-content h1{font-size:clamp(2.25rem,4.4vw,3.55rem);line-height:1.28;color:#fff;letter-spacing:-.045em}
+.hero-content p{font-size:clamp(1rem,1.4vw,1.12rem);line-height:1.9;color:#e0ecfa;margin-bottom:28px}
+.hero-btn{background:#fff;color:#174779;border-radius:3px;padding:13px 22px;font-size:.95rem}
+.hero-btn:hover{background:#e8f2ff;color:#12365d}
+.hero-visual{min-width:0}
+.laptop-mock{max-width:430px;transform:scale(1.08)}
+.laptop-screen{height:235px;border-width:10px;background:linear-gradient(135deg,#102b51,#397fbe)}
+.globe-ring{width:136px;height:136px}
+.float-badge{width:42px;height:42px;font-size:1rem}
+.category-strip{margin-top:26px;border-radius:4px;box-shadow:none}
+.category-item{padding:30px 18px;min-height:158px}
+.cat-title{font-size:1.04rem}
+.cat-desc{font-size:.85rem}
+.featured-section{margin-top:42px}
+.section-head h2{font-size:1.3rem}
+.card-grid{gap:20px}
+.resource-card{border-radius:4px;box-shadow:none}
+.thumb{height:150px}
+.site-footer{padding:22px 0}
+@media(max-width:900px){
+ .page-main>.container{max-width:100%}
+ .hero-banner{min-height:0;grid-template-columns:1fr  .8fr;padding:42px 34px;gap:24px}
+ .laptop-mock{transform:none}
+ .laptop-screen{height:190px}
+}
+@media(max-width:720px){
+ .page-main{padding:14px 0 38px}
+ .page-main>.container{padding-left:15px;padding-right:15px}
+ .hero-banner{grid-template-columns:1fr;gap:24px;padding:36px 25px;border-radius:3px}
+ .hero-content h1{font-size:clamp(2rem,8vw,2.7rem)}
+ .hero-content p{font-size:.96rem;line-height:1.75}
+ .hero-visual{width:min(100%,380px);margin:0 auto}
+ .laptop-screen{height:180px}
+ .category-strip{margin-top:16px}
+ .category-item{min-height:138px}
+ .featured-section{margin-top:32px}
+ .card-grid{grid-template-columns:1fr}
+ .thumb{height:135px}
+}
+@media(max-width:420px){
+ .hero-banner{padding:30px 19px}
+ .hero-visual{display:none}
+ .category-strip{grid-template-columns:1fr}
+ .category-item{min-height:0;padding:18px 14px;border-right:0;border-bottom:1px solid var(--border-light)}
+ .category-item:nth-child(1),.category-item:nth-child(2){border-bottom:1px solid var(--border-light)}
+ .category-item:last-child{border-bottom:0}
+ .cat-icon{margin-bottom:4px}
+}
