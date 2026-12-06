@@ -26,25 +26,52 @@
 @media(max-width:900px){.header-inner{align-items:flex-start}.main-nav{order:3;width:100%;flex-wrap:wrap}.header-search{margin-left:auto}}
 @media(max-width:560px){.header-inner{gap:8px}.main-nav{gap:2px}.nav-trigger,.main-nav a{padding:7px 8px;font-size:.8rem}.dropdown-menu{min-width:190px}.header-search{width:100%;order:4}}
 
-/* 자료 목록: 카드형 박스 대신 게시판형 행 목록으로 통일 */
+/* 세부페이지 목록: 게시판형 행 배치 */
 .grid{display:block;border-top:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden}
-.grid>.card{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);align-items:center;gap:18px;padding:17px 20px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;box-shadow:none;transform:none;transition:background .15s}
+.grid>.card{display:grid;grid-template-columns:minmax(130px,170px) minmax(190px,260px) minmax(0,1fr);align-items:center;gap:8px 18px;padding:17px 20px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;box-shadow:none;transform:none;transition:background .15s}
 .grid>.card:last-child{border-bottom:0}
 .grid>.card:hover{background:#f5f8fd;border-color:var(--line);box-shadow:none;transform:none}
-.grid>.card .tag{margin:0;justify-self:start;white-space:nowrap}
-.grid>.card h2,.grid>.card h3{margin:0;font-size:1rem}
-.grid>.card p{margin:0;grid-column:2;color:var(--muted);font-size:.88rem}
-.edu-grid{display:block;border-top:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden}
-.edu-grid>.edu-card{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);align-items:center;gap:5px 18px;padding:16px 20px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff}
-.edu-grid>.edu-card:last-child{border-bottom:0}
-.edu-grid>.edu-card:hover{background:#f5f8fd}
-.edu-grid>.edu-card .edu-tag{grid-row:1 / span 2;justify-self:start;margin:0}
-.edu-grid>.edu-card h3,.edu-grid>.edu-card p,.edu-grid>.edu-card .edu-link{grid-column:2}
-.edu-grid>.edu-card h3{margin:0;font-size:1rem}
-.edu-grid>.edu-card p{margin:0;color:var(--muted);font-size:.88rem}
-.edu-grid>.edu-card .edu-link{font-size:.84rem}
-@media(max-width:600px){
- .grid>.card,.edu-grid>.edu-card{grid-template-columns:1fr;gap:5px;padding:15px 16px}
- .grid>.card p,.edu-grid>.edu-card h3,.edu-grid>.edu-card p,.edu-grid>.edu-card .edu-link{grid-column:1}
- .edu-grid>.edu-card .edu-tag{grid-row:auto}
+.grid>.card .tag{grid-column:1;grid-row:1;justify-self:start;margin:0;white-space:nowrap}
+.grid>.card h2,.grid>.card h3{grid-column:2;grid-row:1;margin:0;font-size:1rem}
+.grid>.card p{grid-column:3;grid-row:1;margin:0;color:var(--muted);font-size:.88rem}
+body .edu-grid{display:block;border-top:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden}
+body .edu-grid>.edu-card{display:grid;grid-template-columns:minmax(130px,170px) minmax(190px,260px) minmax(0,1fr);align-items:center;gap:5px 18px;padding:16px 20px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff}
+body .edu-grid>.edu-card:last-child{border-bottom:0}
+body .edu-grid>.edu-card:hover{background:#f5f8fd}
+body .edu-grid>.edu-card .edu-tag{grid-column:1;grid-row:1 / span 3;justify-self:start;margin:0}
+body .edu-grid>.edu-card h3{grid-column:2;grid-row:1;margin:0;font-size:1rem}
+body .edu-grid>.edu-card p{grid-column:3;grid-row:1;margin:0;color:var(--muted);font-size:.88rem}
+body .edu-grid>.edu-card .edu-link{grid-column:2 / 4;grid-row:2;font-size:.84rem}
+body .resource-list{display:block;border-top:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden}
+body .resource-list>.resource-card{display:grid;grid-template-columns:minmax(220px,32%) minmax(0,1fr);gap:5px 22px;padding:18px 20px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;box-shadow:none}
+body .resource-list>.resource-card:last-child{border-bottom:0}
+body .resource-list>.resource-card:hover{background:#f5f8fd;transform:none;box-shadow:none}
+body .resource-list>.resource-card h3{grid-column:1;grid-row:1 / span 5;align-self:start;margin:0;font-size:1rem;line-height:1.6}
+body .resource-list>.resource-card .resource-meta,
+body .resource-list>.resource-card .resource-status,
+body .resource-list>.resource-card .resource-purpose,
+body .resource-list>.resource-card .resource-note,
+body .resource-list>.resource-card .resource-link{grid-column:2;margin:0}
+body .resource-list>.resource-card .resource-meta{grid-row:1}
+body .resource-list>.resource-card .resource-status{grid-row:2;justify-self:start}
+body .resource-list>.resource-card .resource-purpose{grid-row:3}
+body .resource-list>.resource-card .resource-note{grid-row:4}
+body .resource-list>.resource-card .resource-link{grid-row:5}
+body .ref-list{display:block;border-top:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden}
+body .ref-list>.ref-item{display:grid;grid-template-columns:minmax(220px,32%) minmax(0,1fr);gap:6px 22px;padding:18px 20px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff}
+body .ref-list>.ref-item:last-child{border-bottom:0}
+body .ref-list>.ref-item h2{grid-column:1;grid-row:1 / span 4;margin:0;font-size:1rem}
+body .ref-list>.ref-item .status,
+body .ref-list>.ref-item .meta,
+body .ref-list>.ref-item p{grid-column:2;margin:0}
+body .ref-list>.ref-item .status{grid-row:1;justify-self:start}
+body .ref-list>.ref-item .meta{grid-row:2}
+body .ref-list>.ref-item p{grid-row:auto}
+@media(max-width:700px){
+ .grid>.card,body .edu-grid>.edu-card{grid-template-columns:1fr;gap:5px;padding:15px 16px}
+ .grid>.card .tag,.grid>.card h2,.grid>.card h3,.grid>.card p,
+ body .edu-grid>.edu-card .edu-tag,body .edu-grid>.edu-card h3,body .edu-grid>.edu-card p,body .edu-grid>.edu-card .edu-link{grid-column:1;grid-row:auto}
+ body .resource-list>.resource-card,body .ref-list>.ref-item{grid-template-columns:1fr;gap:6px;padding:16px}
+ body .resource-list>.resource-card h3,body .resource-list>.resource-card .resource-meta,body .resource-list>.resource-card .resource-status,body .resource-list>.resource-card .resource-purpose,body .resource-list>.resource-card .resource-note,body .resource-list>.resource-card .resource-link,
+ body .ref-list>.ref-item h2,body .ref-list>.ref-item .status,body .ref-list>.ref-item .meta,body .ref-list>.ref-item p{grid-column:1;grid-row:auto}
 }
