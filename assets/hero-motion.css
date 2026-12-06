@@ -1,0 +1,45 @@
+/* 메인 비주얼에 은은한 움직임을 더하고, 접근성 설정을 존중합니다. */
+.home-hero{
+  background-size:140% 140%;
+  animation:hero-background-drift 24s ease-in-out infinite alternate;
+}
+.home-hero:before{
+  background:
+    radial-gradient(circle at 78% 44%,rgba(115,174,235,.30),transparent 32%),
+    radial-gradient(circle at 18% 85%,rgba(54,133,190,.18),transparent 34%);
+  animation:hero-light-drift 18s ease-in-out infinite alternate;
+}
+.home-hero-art .orbit-one{animation:orbit-turn 28s linear infinite}
+.home-hero-art .orbit-two{animation:orbit-turn-reverse 34s linear infinite}
+.home-hero-art .orbit-core{animation:core-breathe 5.5s ease-in-out infinite}
+.home-hero-art .orbit-node{will-change:transform}
+.home-hero-art .node-one{animation:node-float-one 6s ease-in-out infinite}
+.home-hero-art .node-two{animation:node-float-two 7s ease-in-out infinite}
+.home-hero-art .node-three{animation:node-float-three 6.5s ease-in-out infinite}
+@keyframes hero-background-drift{
+  0%{background-position:0% 50%}
+  100%{background-position:100% 50%}
+}
+@keyframes hero-light-drift{
+  0%{transform:translate3d(-1%,0,0)}
+  100%{transform:translate3d(2%,-2%,0)}
+}
+@keyframes orbit-turn{from{rotate:0deg}to{rotate:360deg}}
+@keyframes orbit-turn-reverse{from{rotate:360deg}to{rotate:0deg}}
+@keyframes core-breathe{
+  0%,100%{box-shadow:0 0 0 18px #ffffff08,0 20px 70px #07182c80}
+  50%{box-shadow:0 0 0 25px #ffffff0d,0 24px 82px #07182c99}
+}
+@keyframes node-float-one{0%,100%{translate:0 0;rotate:-7deg}50%{translate:0 -12px;rotate:-3deg}}
+@keyframes node-float-two{0%,100%{translate:0 0;rotate:8deg}50%{translate:0 10px;rotate:4deg}}
+@keyframes node-float-three{0%,100%{translate:0 0;rotate:-4deg}50%{translate:0 -9px;rotate:1deg}}
+@media(max-width:820px){
+  .home-hero-art .orbit-one{animation-duration:34s}
+  .home-hero-art .orbit-two{animation-duration:40s}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-hero,.home-hero:before,.home-hero-art .orbit-one,.home-hero-art .orbit-two,
+  .home-hero-art .orbit-core,.home-hero-art .orbit-node{
+    animation:none!important;translate:none!important;rotate:none!important
+  }
+}
