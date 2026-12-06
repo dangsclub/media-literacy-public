@@ -118,9 +118,9 @@
         },
         {
           "label": "민주주의·노동 등 주제",
-          "href": "/categories/topics.html",
+          "href": "/categories/democracy-labor.html",
           "page": {
-            "path": "categories/topics.html",
+            "path": "categories/democracy-labor.html",
             "title": "민주주의·노동 등 주제",
             "description": "민주주의, 노동, 정체성 등 다양한 사회 주제를 미디어 리터러시 관점에서 탐구합니다.",
             "category": "주제별 자료"
