@@ -55,6 +55,19 @@
     {
       "title": "자료 이용 안내",
       "note": "이 페이지는 교육 방향과 자료 구성 안내입니다. 세부 수업자료 및 배포 파일은 공개용 자료가 준비되는 대로 별도 연결합니다."
+    },
+    {
+      "title": "배포용 자료",
+      "description": "장애인 미디어 리터러시 교육자료 통합 배포 패키지입니다.",
+      "cards": [
+        {
+          "tag": "DISTRIBUTION PACKAGE · V1.1",
+          "title": "장애인 미디어 리터러시 전체 배포 패키지",
+          "description": "교수자·학습자 자료를 포함한 통합 배포 ZIP 파일",
+          "linkLabel": "전체 배포 패키지 다운로드",
+          "href": "/downloads/topic-based-education/장애인_미디어리터러시_교수자·학습자_통합배포패키지_v1.1.zip"
+        }
+      ]
     }
   ],
   "footerTitle": "미디어 리터러시 교육 자료실"
