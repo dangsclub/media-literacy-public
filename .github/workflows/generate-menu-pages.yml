@@ -5,6 +5,7 @@ on:
       - 'menu.json'
       - 'scripts/generate-pages.js'
       - 'scripts/page-template.html'
+      - '.github/workflows/generate-menu-pages.yml'
   workflow_dispatch:
 permissions:
   contents: write
