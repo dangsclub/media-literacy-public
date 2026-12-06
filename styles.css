@@ -607,9 +607,7 @@ a {
     flex: 1 1 100%;
     width: 100%;
     justify-content: flex-start;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scrollbar-width: thin;
+    overflow: visible;
     padding-bottom: 2px;
   }
 
