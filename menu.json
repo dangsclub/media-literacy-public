@@ -1,26 +1,81 @@
 {
   "siteTitle": "미디어 리터러시 자료실",
   "menus": [
-    {"label":"홈","href":"/","items":[]},
-    {"label":"프로젝트 안내","items":[
-      {"label":"프로젝트 소개","href":"/document.html?file=project%2F%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C.md"},
-      {"label":"개발 체계와 기준","href":"/document.html?file=project%2F%EA%B0%9C%EB%B0%9C%EC%B2%B4%EA%B3%84%EC%99%80%EA%B8%B0%EC%A4%80.md"},
-      {"label":"자료 이용 안내","href":"/document.html?file=project%2F%EC%9E%90%EB%A3%8C%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4.md"}
-    ]},
-    {"label":"자료실","items":[
-      {"label":"연구문헌","href":"/library/research.html"},
-      {"label":"기관 발행자료","href":"/library/institutions.html"},
-      {"label":"최근 이슈","href":"/library/issues.html"}
-    ]},
-    {"label":"교육 분야","items":[
-      {"label":"연구문헌","href":"/library/research.html","description":"교육 연구와 개발의 근거 자료"},
-      {"label":"학교교육","href":"/categories/school.html","description":"초등학교 · 중학교 · 고등학교"},
-      {"label":"평생교육","href":"/categories/lifelong.html","description":"성인 · 시민 · 도서관·문화기관 교육"},
-      {"label":"주제별교육","href":"/categories/topics.html","description":"방송프로그램 제작 · 영상콘텐츠 기획·제작"}
-    ]},
-    {"label":"주제별 자료","items":[
-      {"label":"방송프로그램 제작","href":"/topic-based/broadcast-program-production/index.html"},
-      {"label":"영상콘텐츠 기획·제작","href":"/topic-based/video-content-production/index.html"}
-    ]}
+    {
+      "label": "홈",
+      "href": "/",
+      "items": []
+    },
+    {
+      "label": "프로젝트 안내",
+      "items": [
+        {
+          "label": "프로젝트 소개",
+          "href": "/document.html?file=project%2F%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C.md"
+        },
+        {
+          "label": "개발 체계와 기준",
+          "href": "/document.html?file=project%2F%EA%B0%9C%EB%B0%9C%EC%B2%B4%EA%B3%84%EC%99%80%EA%B8%B0%EC%A4%80.md"
+        },
+        {
+          "label": "자료 이용 안내",
+          "href": "/document.html?file=project%2F%EC%9E%90%EB%A3%8C%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4.md"
+        }
+      ]
+    },
+    {
+      "label": "자료실",
+      "items": [
+        {
+          "label": "연구문헌",
+          "href": "/library/research.html"
+        },
+        {
+          "label": "기관 발행자료",
+          "href": "/library/institutions.html"
+        },
+        {
+          "label": "최근 이슈",
+          "href": "/library/issues.html"
+        }
+      ]
+    },
+    {
+      "label": "교육 분야",
+      "items": [
+        {
+          "label": "연구문헌",
+          "href": "/library/research.html",
+          "description": "교육 연구와 개발의 근거 자료"
+        },
+        {
+          "label": "학교교육",
+          "href": "/categories/school.html",
+          "description": "초등학교 · 중학교 · 고등학교"
+        },
+        {
+          "label": "평생교육",
+          "href": "/categories/lifelong.html",
+          "description": "성인 · 시민 · 도서관·문화기관 교육"
+        }
+      ]
+    },
+    {
+      "label": "주제별 자료",
+      "items": [
+        {
+          "label": "방송프로그램 제작",
+          "href": "/topic-based/broadcast-program-production/index.html"
+        },
+        {
+          "label": "영상콘텐츠 기획·제작",
+          "href": "/topic-based/video-content-production/index.html"
+        },
+        {
+          "label": "장애인 미디어 리터러시",
+          "href": "/categories/disability.html"
+        }
+      ]
+    }
   ]
 }
