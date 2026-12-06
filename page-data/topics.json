@@ -32,6 +32,13 @@
           "description": "플랫폼과 시청자를 고려해 영상콘텐츠를 기획하고 제작하는 프로젝트형 교육과정",
           "linkLabel": "교육과정 살펴보기",
           "href": "/topic-based/video-content-production/index.html"
+        },
+        {
+          "tag": "03 · ACCESSIBLE MEDIA LITERACY",
+          "title": "장애인 미디어 리터러시",
+          "description": "장애인의 정보 접근권과 다양한 접근 요구를 고려한 미디어 이해·비판·표현·참여 교육",
+          "linkLabel": "교육 안내 보기",
+          "href": "/categories/disability.html"
         }
       ]
     }
