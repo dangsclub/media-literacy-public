@@ -62,9 +62,14 @@
       "label": "교육 분야",
       "items": [
         {
-          "label": "공교육",
+          "label": "연구문헌",
+          "href": "/library/research.html",
+          "description": "교육 연구와 개발의 근거가 되는 학술논문·연구보고서"
+        },
+        {
+          "label": "학교교육",
           "href": "/categories/school.html",
-          "description": "초등교육 · 중학교육 · 고등학교육"
+          "description": "초등학교 · 중학교 · 고등학교"
         },
         {
           "label": "평생교육",
@@ -72,26 +77,9 @@
           "description": "성인 · 시민 · 도서관·문화기관 교육"
         },
         {
-          "label": "직업·산업교육",
-          "href": "/categories/vocational.html",
-          "description": "직무 · 산업별 · 디지털 역량교육",
-          "page": {
-            "path": "categories/vocational.html",
-            "title": "직업·산업교육",
-            "description": "직무와 산업 현장의 요구를 반영한 미디어 리터러시 교육 자료를 살펴봅니다.",
-            "category": "교육 분야"
-          }
-        },
-        {
-          "label": "공공·지역사회교육",
-          "href": "/categories/community.html",
-          "description": "공공기관 · 지역사회 · 복지기관 교육",
-          "page": {
-            "path": "categories/community.html",
-            "title": "공공·지역사회교육",
-            "description": "공공기관과 지역사회, 복지기관 등에서 활용할 수 있는 미디어 리터러시 교육 자료를 살펴봅니다.",
-            "category": "교육 분야"
-          }
+          "label": "주제별교육",
+          "href": "/categories/topics.html",
+          "description": "방송프로그램 제작 · 영상콘텐츠 기획·제작"
         }
       ]
     },
@@ -108,23 +96,11 @@
         },
         {
           "label": "여성·성평등",
-          "href": "/categories/gender.html",
-          "page": {
-            "path": "categories/gender.html",
-            "title": "여성·성평등",
-            "description": "성평등과 재현, 미디어 속 성별 고정관념을 비판적으로 살펴보는 교육 자료입니다.",
-            "category": "주제별 자료"
-          }
+          "href": "/categories/gender.html"
         },
         {
           "label": "민주주의·노동 등 주제",
-          "href": "/categories/democracy-labor.html",
-          "page": {
-            "path": "categories/democracy-labor.html",
-            "title": "민주주의·노동 등 주제",
-            "description": "민주주의, 노동, 정체성 등 다양한 사회 주제를 미디어 리터러시 관점에서 탐구합니다.",
-            "category": "주제별 자료"
-          }
+          "href": "/categories/democracy-labor.html"
         }
       ]
     }
