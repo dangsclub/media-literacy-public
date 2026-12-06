@@ -1,0 +1,13 @@
+{
+  "siteTitle": "미디어 리터러시 자료실",
+  "tagline": "연구 근거를 바탕으로 교육과 실천을 연결합니다",
+  "footer": {
+    "proposer": "dangsclub",
+    "support": "기획·설계 및 구현 지원 ChatGPT (GPT-6)",
+    "links": [
+      {"label":"프로젝트 안내","href":"/document.html?file=project%2F%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C.md"},
+      {"label":"자료 이용 안내","href":"/document.html?file=project%2F%EC%9E%90%EB%A3%8C%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4.md"},
+      {"label":"기준 원본자료","href":"/references/index.html"}
+    ]
+  }
+}

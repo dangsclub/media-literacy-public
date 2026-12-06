@@ -1,0 +1,30 @@
+{
+  "hero": {
+    "eyebrow": "MEDIA LITERACY · RESEARCH & EDUCATION",
+    "title": "미디어를 이해하고,\n판단하고, 참여하다",
+    "description": "연구 근거에서 교육 설계와 실천까지.\n미디어 리터러시 교육을 위한 자료를 체계적으로 연결합니다.",
+    "primary": {"label":"교육자료 살펴보기","href":"/categories/school.html"},
+    "secondary": {"label":"프로젝트 소개","href":"/document.html?file=project%2F%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C.md"},
+    "visualLabel": "RESEARCH · LEARNING · PARTICIPATION"
+  },
+  "intro": {
+    "eyebrow":"ARCHIVE GUIDE",
+    "title":"필요한 자료를 목적에 맞게 찾아보세요",
+    "description":"공식 자료와 연구문헌을 바탕으로 교육 분야와 주제에 맞는 자료를 정리했습니다."
+  },
+  "categories": [
+    {"number":"01","eyebrow":"RESEARCH","title":"연구문헌","description":"미디어 리터러시 연구와 이론적·정책적 근거 자료","href":"/library/research.html","tone":"blue"},
+    {"number":"02","eyebrow":"SCHOOL EDUCATION","title":"학교교육","description":"초등학교·중학교·고등학교 교육자료와 이용 안내","href":"/categories/school.html","tone":"navy"},
+    {"number":"03","eyebrow":"LIFELONG LEARNING","title":"평생교육","description":"성인과 생애주기를 고려한 평생교육 자료","href":"/categories/lifelong.html","tone":"teal"},
+    {"number":"04","eyebrow":"TOPIC-BASED","title":"주제별교육","description":"방송프로그램 제작 · 영상콘텐츠 기획·제작","href":"/categories/topics.html","tone":"violet"}
+  ],
+  "topics": [
+    {"number":"01","title":"방송프로그램 제작","description":"기획·구성·촬영·편집·시사와 개선을 잇는 프로젝트형 교육","meta":"PROJECT-BASED · DISCUSSION & COLLABORATION","href":"/topic-based/broadcast-program-production/index.html"},
+    {"number":"02","title":"영상콘텐츠 기획·제작","description":"주제 설정부터 시청자 분석, 스토리 설계와 콘텐츠 제작까지","meta":"PROJECT-BASED · DISCUSSION & COLLABORATION","href":"/topic-based/video-content-production/index.html"}
+  ],
+  "pathway": [
+    {"step":"01","title":"연구 근거 확인","description":"학술문헌·공식자료·정책자료 탐색"},
+    {"step":"02","title":"교육 분야 선택","description":"학교·평생·주제별 교육자료 탐색"},
+    {"step":"03","title":"수업자료 활용","description":"운영안·지도안·활동지·평가자료 활용"}
+  ]
+}

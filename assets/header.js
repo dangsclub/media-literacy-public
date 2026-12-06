@@ -1,7 +1,7 @@
 (async () => {
   const mount = document.getElementById('shared-site-header');
   if (!mount) return;
-  let config;
+  const sharedCss = document.createElement('link'); sharedCss.rel = 'stylesheet'; sharedCss.href = '/assets/site-system.css'; document.head.appendChild(sharedCss);\n  let config;
   try {
     const response = await fetch('/menu.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('menu.json load failed');

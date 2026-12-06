@@ -1,162 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="미디어 리터러시 연구 근거와 교육 분야별·주제별 교육자료를 한곳에서 탐색하는 자료실">
+  <meta name="theme-color" content="#10243f">
   <title>미디어 리터러시 자료실</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/assets/site-system.css">
 </head>
-<body>
+<body class="home-page">
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
   <div id="shared-site-header"></div>
-
-  <main class="page-main">
-    <div class="container">
-      <section class="hero-banner" aria-label="메인 소개">
-        <div class="hero-content">
-          <h1>미디어를 이해하고,<br />판단하고, 참여하다</h1>
-          <p>
-            연구 근거부터 학교·평생·주제별 교육까지,<br />
-            체계적으로 개발한 미디어 리터러시 자료를 만나보세요.
-          </p>
-          <a href="./categories/topics.html" class="hero-btn">
-            자료 둘러보기 <span aria-hidden="true">→</span>
-          </a>
-        </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="laptop-mock">
-            <div class="laptop-screen">
-              <div class="globe-ring"></div>
-              <span class="float-badge badge-play">▶</span>
-              <span class="float-badge badge-img">▣</span>
-              <span class="float-badge badge-doc">▤</span>
-              <span class="float-badge badge-globe">🌐</span>
-            </div>
-            <div class="laptop-base"></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="category-strip" aria-label="주요 교육 분야">
-        <a href="./library/research.html" class="category-item">
-          <span class="cat-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-              <path d="M9 11.5C15 9.5 20 10.5 24 14V38C20 34.5 15 33.5 9 35.5V11.5Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2" stroke-linejoin="round"/>
-              <path d="M39 11.5C33 9.5 28 10.5 24 14V38C28 34.5 33 33.5 39 35.5V11.5Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.2" stroke-linejoin="round"/>
-              <path d="M15 19H20M15 24H20M28 19H33M28 24H33" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </span>
-          <span class="cat-title">연구문헌</span>
-          <span class="cat-desc">미디어 리터러시 연구 및 근거 자료</span>
-        </a>
-
-        <a href="./categories/school.html" class="category-item">
-          <span class="cat-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-              <path d="M24 10L6 18L24 26L42 18L24 10Z" fill="#2563eb" />
-              <path d="M13 22.5V31.5C13 31.5 17.5 36 24 36C30.5 36 35 31.5 35 31.5V22.5" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M40 19V30" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" />
-            </svg>
-          </span>
-          <span class="cat-title">학교교육</span>
-          <span class="cat-desc">초·중·고 교육 자료</span>
-        </a>
-
-        <a href="./categories/lifelong.html" class="category-item">
-          <span class="cat-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-              <path d="M24 15C19.5 11.5 12 11.5 8 14V34C12 31.5 19.5 31.5 24 35C28.5 31.5 36 31.5 40 34V14C36 11.5 28.5 11.5 24 15Z" fill="#3b82f6" />
-              <path d="M24 15V35" stroke="#ffffff" stroke-width="2.2" />
-            </svg>
-          </span>
-          <span class="cat-title">평생교육</span>
-          <span class="cat-desc">성인·생애주기별 교육</span>
-        </a>
-
-        <a href="./categories/topics.html" class="category-item">
-          <span class="cat-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
-              <circle cx="24" cy="17" r="6" fill="#2563eb" />
-              <path d="M13 34C13 28.8 17.9 25 24 25C30.1 25 35 28.8 35 34" fill="#2563eb" />
-              <circle cx="13" cy="19" r="4.2" fill="#60a5fa" />
-              <circle cx="35" cy="19" r="4.2" fill="#60a5fa" />
-            </svg>
-          </span>
-          <span class="cat-title">주제별교육</span>
-          <span class="cat-desc">방송프로그램 제작 · 영상콘텐츠 기획·제작</span>
-        </a>
-      </section>
-
-      <section class="featured-section" aria-label="추천 자료">
-        <div class="section-head">
-          <h2><span class="section-bar" aria-hidden="true"></span>추천 자료</h2>
-          <a href="./references/index.html" class="more-link">자료 전체 보기 &gt;</a>
-        </div>
-
-        <div class="card-grid" id="featuredGrid">
-          <a href="./library/research.html" class="resource-card" data-keywords="문헌자료 연구 미디어 리터러시">
-            <div class="thumb thumb-news">
-              <div class="newspaper-mock">
-                <span class="np-head">PAPER</span>
-                <span class="np-line"></span>
-                <span class="np-line short"></span>
-              </div>
-            </div>
-            <p class="card-category">문헌자료</p>
-            <p class="card-title">미디어 리터러시 교육의 연구·근거자료</p>
-          </a>
-
-          <a href="./library/institutions.html" class="resource-card" data-keywords="기관 발행자료 교육부 국가교육위원회 교육과정">
-            <div class="thumb thumb-social">
-              <div class="phone-mock">
-                <span class="app-dot d1"></span>
-                <span class="app-dot d2"></span>
-                <span class="app-dot d3"></span>
-                <span class="app-dot d4"></span>
-              </div>
-            </div>
-            <p class="card-category">기관 발행자료</p>
-            <p class="card-title">교육부·국가교육위원회 교육과정 원문</p>
-          </a>
-
-          <a href="./library/issues.html" class="resource-card" data-keywords="최근이슈 뉴스 허위정보 팩트체크">
-            <div class="thumb thumb-ai">
-              <div class="lecture-mock">
-                <span class="board-box">ISSUE</span>
-                <span class="speaker-dot"></span>
-              </div>
-            </div>
-            <p class="card-category">최근 이슈</p>
-            <p class="card-title">뉴스의 진짜와 가짜를 구별하는 법</p>
-          </a>
-        </div>
-      </section>
-    </div>
+  <main id="main-content" class="site-home" data-page="home" aria-live="polite">
+    <div class="home-loading"><span class="loading-mark"></span><p>자료실을 준비하고 있습니다.</p></div>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-credits">
-        <span>제안 dangsclub</span>
-        <span aria-hidden="true">|</span>
-        <span>기획·설계 및 구현 지원 ChatGPT (GPT-6)</span>
-      </div>
-
-      <div class="footer-links">
-        <a href="./references/index.html">프로젝트 안내</a>
-        <span aria-hidden="true">|</span>
-        <a href="./school/high-school/index.html">자료 이용 안내</a>
-        <span aria-hidden="true">|</span>
-        <a href="./references/index.html">저작권 및 출처</a>
-      </div>
-
-      <a href="#top" class="top-btn" aria-label="맨 위로 이동">↑</a>
-    </div>
-  </footer>
-
-  <script src="/assets/header.js"></script>
+  <div id="shared-site-footer"></div>
+  <script src="/assets/header.js" defer></script>
+  <script src="/templates/home.js" defer></script>
+  <script src="/assets/site.js" defer></script>
 </body>
 </html>
