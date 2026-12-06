@@ -54,20 +54,5 @@
   if (search) search.addEventListener('input', e => filter(e.target.value));
 
   if (form) form.addEventListener('submit', e => { e.preventDefault(); filter(search?.value || ''); });
-  // Shared scroll behavior for every page using the global header.
-  const revealTargets = document.querySelectorAll('.resource-card, .topic-course, .ref-item, .card, .panel, .resource-group, .notice, .docnav');
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    revealTargets.forEach(el => el.classList.add('site-reveal'));
-    const revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('site-revealed'); revealObserver.unobserve(entry.target); }
-      });
-    }, {threshold:0.08, rootMargin:'0px 0px -24px 0px'});
-    revealTargets.forEach(el => revealObserver.observe(el));
-  }
-  const headerElement = mount.querySelector('.site-header');
-  const updateScrolledState = () => headerElement?.classList.toggle('is-scrolled', window.scrollY > 12);
-  updateScrolledState();
-  window.addEventListener('scroll', updateScrolledState, {passive:true});
 
 })();
