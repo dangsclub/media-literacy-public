@@ -1,8 +1,8 @@
 {
   "hero": {
     "eyebrow": "MEDIA LITERACY · RESEARCH & EDUCATION",
-    "title": "미디어를 이해하고,\n판단하고, 참여하다",
-    "description": "연구 근거에서 교육 설계와 실천까지.\n미디어 리터러시 교육을 위한 자료를 체계적으로 연결합니다.",
+    "title": "일상 속 미디어,\n제대로 들여다보고\n바르게 이용하기",
+    "description": "매일 만나는 미디어를 비판적으로 살펴보고,\n정보를 바르게 판단하며 책임 있게 이용하는 힘을 기릅니다.",
     "primary": {
       "label": "교육자료 살펴보기",
       "href": "/categories/school.html"
@@ -11,7 +11,7 @@
       "label": "프로젝트 소개",
       "href": "/document.html?file=project%2F%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C.md"
     },
-    "visualLabel": "RESEARCH · LEARNING · PARTICIPATION"
+    "visualLabel": "NOTICE · THINK · PARTICIPATE"
   },
   "intro": {
     "eyebrow": "ARCHIVE GUIDE",
