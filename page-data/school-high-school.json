@@ -1,0 +1,263 @@
+{
+  "title": "고등학교 교육자료",
+  "eyebrow": "HIGH SCHOOL",
+  "description": "고등학교 공통 기본안과 고1·고2·고3 심화안의 교사용·학습자용 자료를 구분해 제공합니다.",
+  "breadcrumb": [
+    {
+      "label": "홈",
+      "href": "/"
+    },
+    {
+      "label": "교육 분야",
+      "href": "/categories/school.html"
+    },
+    {
+      "label": "학교교육",
+      "href": "/categories/school.html"
+    },
+    {
+      "label": "고등학교 교육자료"
+    }
+  ],
+  "notice": "고등학교 공통 기본안과 1·2·3학년 심화안의 공개된 문서 링크를 연결했습니다. 현재 공개 저장소에 교사용·학습자용 ZIP, 운영안 및 홍보기획, 교수활동지, 학생용 평가자료는 확인되지 않아 해당 항목은 미등록으로 표시합니다.",
+  "downloads": [],
+  "groups": [
+    {
+      "title": "공통 기본안 · 교사용 개별 자료",
+      "items": [
+        [
+          "운영안 및 홍보기획",
+          "운영안 및 홍보기획",
+          "교육과정 운영·홍보 계획과 기관 운영 안내",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "수업계획서",
+          "수업계획서",
+          "교육 목표와 단원·차시 운영 계획",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_common_course_plan.md",
+          null
+        ],
+        [
+          "수업지도안",
+          "수업지도안",
+          "차시별 교수·학습 과정과 교수자·학습자 활동",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_common_lesson_plans.md",
+          null
+        ],
+        [
+          "교수활동지",
+          "교수활동지",
+          "교수자용 수업 진행·활동 지원 자료",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "평가자료(교수자용)",
+          "평가자료(교수자용)",
+          "교수자용 평가 기준과 피드백 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_common_rubrics.md",
+          null
+        ]
+      ]
+    },
+    {
+      "title": "공통 기본안 · 학습자용 개별 자료",
+      "items": [
+        [
+          "학생활동지",
+          "학생활동지",
+          "학습자용 활동·기록·성찰 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_common_worksheets.md",
+          null
+        ],
+        [
+          "평가자료(학생용)",
+          "평가자료(학생용)",
+          "학습자 자기평가·동료평가 및 성찰 자료",
+          null,
+          "공개 자료 미등록"
+        ]
+      ]
+    },
+    {
+      "title": "고1 심화안 · 교사용 개별 자료",
+      "items": [
+        [
+          "운영안 및 홍보기획",
+          "운영안 및 홍보기획",
+          "교육과정 운영·홍보 계획과 기관 운영 안내",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "수업계획서",
+          "수업계획서",
+          "교육 목표와 단원·차시 운영 계획",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade1_course_plan.md",
+          null
+        ],
+        [
+          "수업지도안",
+          "수업지도안",
+          "차시별 교수·학습 과정과 교수자·학습자 활동",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade1_lesson_plans.md",
+          null
+        ],
+        [
+          "교수활동지",
+          "교수활동지",
+          "교수자용 수업 진행·활동 지원 자료",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "평가자료(교수자용)",
+          "평가자료(교수자용)",
+          "교수자용 평가 기준과 피드백 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade1_rubrics.md",
+          null
+        ]
+      ]
+    },
+    {
+      "title": "고1 심화안 · 학습자용 개별 자료",
+      "items": [
+        [
+          "학생활동지",
+          "학생활동지",
+          "학습자용 활동·기록·성찰 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade1_worksheets.md",
+          null
+        ],
+        [
+          "평가자료(학생용)",
+          "평가자료(학생용)",
+          "학습자 자기평가·동료평가 및 성찰 자료",
+          null,
+          "공개 자료 미등록"
+        ]
+      ]
+    },
+    {
+      "title": "고2 심화안 · 교사용 개별 자료",
+      "items": [
+        [
+          "운영안 및 홍보기획",
+          "운영안 및 홍보기획",
+          "교육과정 운영·홍보 계획과 기관 운영 안내",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "수업계획서",
+          "수업계획서",
+          "교육 목표와 단원·차시 운영 계획",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade2_course_plan.md",
+          null
+        ],
+        [
+          "수업지도안",
+          "수업지도안",
+          "차시별 교수·학습 과정과 교수자·학습자 활동",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade2_lesson_plans.md",
+          null
+        ],
+        [
+          "교수활동지",
+          "교수활동지",
+          "교수자용 수업 진행·활동 지원 자료",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "평가자료(교수자용)",
+          "평가자료(교수자용)",
+          "교수자용 평가 기준과 피드백 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade2_rubrics.md",
+          null
+        ]
+      ]
+    },
+    {
+      "title": "고2 심화안 · 학습자용 개별 자료",
+      "items": [
+        [
+          "학생활동지",
+          "학생활동지",
+          "학습자용 활동·기록·성찰 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade2_worksheets.md",
+          null
+        ],
+        [
+          "평가자료(학생용)",
+          "평가자료(학생용)",
+          "학습자 자기평가·동료평가 및 성찰 자료",
+          null,
+          "공개 자료 미등록"
+        ]
+      ]
+    },
+    {
+      "title": "고3 심화안 · 교사용 개별 자료",
+      "items": [
+        [
+          "운영안 및 홍보기획",
+          "운영안 및 홍보기획",
+          "교육과정 운영·홍보 계획과 기관 운영 안내",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "수업계획서",
+          "수업계획서",
+          "교육 목표와 단원·차시 운영 계획",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade3_course_plan.md",
+          null
+        ],
+        [
+          "수업지도안",
+          "수업지도안",
+          "차시별 교수·학습 과정과 교수자·학습자 활동",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade3_lesson_plans.md",
+          null
+        ],
+        [
+          "교수활동지",
+          "교수활동지",
+          "교수자용 수업 진행·활동 지원 자료",
+          null,
+          "공개 자료 미등록"
+        ],
+        [
+          "평가자료(교수자용)",
+          "평가자료(교수자용)",
+          "교수자용 평가 기준과 피드백 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade3_rubrics.md",
+          null
+        ]
+      ]
+    },
+    {
+      "title": "고3 심화안 · 학습자용 개별 자료",
+      "items": [
+        [
+          "학생활동지",
+          "학생활동지",
+          "학습자용 활동·기록·성찰 자료",
+          "/document.html?file=resources%2Fhigh-school%2Fhigh_school_grade3_worksheets.md",
+          null
+        ],
+        [
+          "평가자료(학생용)",
+          "평가자료(학생용)",
+          "학습자 자기평가·동료평가 및 성찰 자료",
+          null,
+          "공개 자료 미등록"
+        ]
+      ]
+    }
+  ],
+  "closingNote": "이 화면은 공개 저장소에서 확인되는 자료를 기준으로 구성했습니다. '공개 자료 미등록' 항목은 파일을 임의로 연결하지 않았으며, 실제 파일이 공개 저장소에 반영된 뒤 연결합니다."
+}
