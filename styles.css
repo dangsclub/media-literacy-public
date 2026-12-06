@@ -324,7 +324,7 @@ a {
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 
@@ -453,6 +453,15 @@ a {
   height: 36px;
   background: #059669;
   border-radius: 6px;
+}
+
+.card-category {
+  margin: 0;
+  padding: 12px 14px 0;
+  color: var(--primary, #1d6fe8);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
 }
 
 .card-title {
