@@ -1,31 +1,20 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>학교교육 | 미디어 리터러시 자료실</title><link rel="stylesheet" href="/assets/archive.css"></head><body><div id="shared-site-header"></div><div class="wrap"><div class="crumb"><a href="/">홈</a>　›　학교교육</div></div><section class="hero"><div class="wrap"><div class="eyebrow">RESOURCE CATEGORY</div><h1>학교교육</h1><p>초등학교·중학교·고등학교 학교급을 선택해 교육 자료를 찾아보세요.</p></div></section><main class="main"><div class="wrap"><div class="grid"><a class="card" href="/school/elementary/guide.html"><span class="tag">ELEMENTARY</span><h2>초등학교</h2><p>초등학교 교육자료 구성과 이용 안내</p></a><a class="card" href="/school/middle/guide.html"><span class="tag">MIDDLE SCHOOL</span><h2>중학교</h2><p>중학교 공통 기본안·학년별 심화안 구성과 이용 안내</p></a><a class="card" href="/school/high-school/guide.html"><span class="tag">HIGH SCHOOL</span><h2>고등학교</h2><p>고등학교 공통 기본안·학년별 심화안 구성과 이용 안내</p></a></div></div></main><footer class="foot"><div class="wrap">미디어 리터러시 교육 자료실</div></footer><script>
-(() => {
-  const triggers = Array.from(document.querySelectorAll('.nav-trigger'));
-  function closeMenus(except) {
-    triggers.forEach((trigger) => {
-      const menu = document.getElementById(trigger.getAttribute('aria-controls'));
-      if (trigger !== except) {
-        trigger.setAttribute('aria-expanded', 'false');
-        if (menu) menu.hidden = true;
-      }
-    });
-  }
-  triggers.forEach((trigger) => {
-    trigger.addEventListener('click', () => {
-      const menu = document.getElementById(trigger.getAttribute('aria-controls'));
-      const willOpen = trigger.getAttribute('aria-expanded') !== 'true';
-      closeMenus(trigger);
-      trigger.setAttribute('aria-expanded', String(willOpen));
-      if (menu) menu.hidden = !willOpen;
-    });
-  });
-  document.addEventListener('click', (event) => {
-    if (!event.target.closest('.nav-dropdown')) closeMenus();
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeMenus();
-  });
-})();
-</script>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="초등학교·중학교·고등학교 학교급별 미디어 리터러시 교육자료와 이용 안내">
+<title>학교교육 | 미디어 리터러시 자료실</title>
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/site-system.css">
+<link rel="stylesheet" href="/assets/category-page.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">본문 바로가기</a>
+<div id="shared-site-header"></div>
+<div id="category-page" data-category-page="school"></div>
 <script src="/assets/header.js"></script>
-</body></html>
+<script src="/templates/category.js"></script>
+<script src="/assets/category-page.js"></script>
+</body>
+</html>
