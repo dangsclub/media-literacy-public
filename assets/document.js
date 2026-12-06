@@ -21,7 +21,8 @@ function inline(s){
   .replace(/\[([^\]]+)\]\(([^)]+)\)/g,(m,a,u)=>{
     const href=u.replace(/\.md$/,".html").replace(/"/g,"&quot;");
     const external=/^(https?:|\/)/.test(u);
-    return '<a href="'+href+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+a+'</a>';
+    const label = a==="15개 요소별 교육과정 매핑표" ? "공통 프레임워크 안내" : a==="전체 개발 계획서" || a==="주제별 교육 개발계획서" ? "개발 체계와 기준" : a==="교수학습자료 배포 안내" || a==="주제별 교육 안내서" ? "주제별교육 전체 보기" : a;
+    return '<a href="'+href+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+label+'</a>';
   })
   .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
   .replace(/\*([^*]+)\*/g,"<em>$1</em>");
