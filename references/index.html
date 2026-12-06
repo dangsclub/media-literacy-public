@@ -11,7 +11,76 @@
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap topin"><a class="brand" href="/">미디어 리터러시 교육 자료실<small>MEDIA LITERACY EDUCATION RESOURCES</small></a><a href="/">자료실 첫 화면</a></div></header>
+<header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="미디어 리터러시 자료실 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect width="36" height="36" rx="9" fill="#1d6fe8" />
+            <path d="M10 12.5L18 9.5L26 12.5V23.5L18 26.5L10 23.5V12.5Z" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" />
+            <path d="M16.5 15.2L21.2 18L16.5 20.8V15.2Z" fill="#ffffff" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>미디어 리터러시 자료실</strong>
+          <small>체계적인 미디어 교육 자료와 학습 콘텐츠</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="../index.html" class="nav-home" title="홈">홈</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-project">프로젝트 안내 <span aria-hidden="true">▾</span></button>
+          <div class="dropdown-menu" id="menu-project" hidden>
+            <span class="dropdown-pending">프로젝트 소개 <small>페이지 정리 예정</small></span>
+            <span class="dropdown-pending">개발 체계와 기준 <small>페이지 정리 예정</small></span>
+            <span class="dropdown-pending">자료 이용 안내 <small>페이지 정리 예정</small></span>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-library">자료실 <span aria-hidden="true">▾</span></button>
+          <div class="dropdown-menu" id="menu-library" hidden>
+            <span class="dropdown-pending">연구문헌 <small>페이지 정리 예정</small></span>
+            <span class="dropdown-pending">기관 발행자료 <small>페이지 정리 예정</small></span>
+            <span class="dropdown-pending">최근 이슈 <small>페이지 정리 예정</small></span>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-education">교육 분야 <span aria-hidden="true">▾</span></button>
+          <div class="dropdown-menu" id="menu-education" hidden>
+            <a href="../categories/school.html">공교육 <small>초등교육 · 중학교육 · 고등학교육</small></a>
+            <a href="../categories/lifelong.html">평생교육 <small>성인 · 시민 · 도서관·문화기관 교육</small></a>
+            <span class="dropdown-pending">직업·산업교육 <small>직무 · 산업별 · 디지털 역량교육</small></span>
+            <span class="dropdown-pending">공공·지역사회교육 <small>공공기관 · 지역사회 · 복지기관 교육</small></span>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="menu-topics">주제별 자료 <span aria-hidden="true">▾</span></button>
+          <div class="dropdown-menu" id="menu-topics" hidden>
+            <a href="../categories/disability.html">장애인 미디어교육</a>
+            <a href="../categories/multicultural.html">다문화교육</a>
+            <span class="dropdown-pending">여성·성평등 <small>페이지 정리 예정</small></span>
+            <span class="dropdown-pending">민주주의·노동 등 주제 <small>페이지 정리 예정</small></span>
+          </div>
+        </div>
+      </nav>
+
+      <form class="header-search" id="searchForm" role="search" aria-label="자료 검색">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="검색어를 입력하세요"
+          aria-label="검색어 입력"
+        />
+        <button type="submit" aria-label="검색 실행">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20L16.65 16.65" stroke-linecap="round" />
+          </svg>
+        </button>
+      </form>
+    </div>
+  </header>
 <div class="wrap"><div class="crumb"><a href="/">홈</a>　›　기준 원본자료 안내</div></div>
 <section class="hero"><div class="wrap"><div class="eyebrow">REFERENCE SOURCES</div><h1>기준 원본자료 안내</h1><p>미디어 리터러시 교육과정과 수업자료를 설계할 때 확인하는 공식 교육과정 원문, 개정 고시, 원문 확인 기관 및 보조 데이터의 관계를 안내합니다.</p></div></section>
 <main class="main"><div class="wrap">
@@ -48,4 +117,33 @@
 <div class="docnav"><a href="/">← 자료실 첫 화면</a><a href="/categories/school.html">학교교육 자료 보기 →</a></div>
 </div></main>
 <footer class="foot"><div class="wrap">미디어 리터러시 교육 자료실<small>공개 승인된 교육 자료만 제공합니다.</small></div></footer>
+<script>
+(() => {
+  const triggers = Array.from(document.querySelectorAll('.nav-trigger'));
+  function closeMenus(except) {
+    triggers.forEach((trigger) => {
+      const menu = document.getElementById(trigger.getAttribute('aria-controls'));
+      if (trigger !== except) {
+        trigger.setAttribute('aria-expanded', 'false');
+        if (menu) menu.hidden = true;
+      }
+    });
+  }
+  triggers.forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const menu = document.getElementById(trigger.getAttribute('aria-controls'));
+      const willOpen = trigger.getAttribute('aria-expanded') !== 'true';
+      closeMenus(trigger);
+      trigger.setAttribute('aria-expanded', String(willOpen));
+      if (menu) menu.hidden = !willOpen;
+    });
+  });
+  document.addEventListener('click', (event) => {
+    if (!event.target.closest('.nav-dropdown')) closeMenus();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeMenus();
+  });
+})();
+</script>
 </body></html>
