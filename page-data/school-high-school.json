@@ -20,7 +20,64 @@
     }
   ],
   "notice": "고등학교 공통 기본안과 1·2·3학년 심화안의 공개된 문서 링크를 연결했습니다. 현재 공개 저장소에 교사용·학습자용 ZIP, 운영안 및 홍보기획, 교수활동지, 학생용 평가자료는 확인되지 않아 해당 항목은 미등록으로 표시합니다.",
-  "downloads": [],
+  "downloads": [
+    {
+      "title": "공통 기본안 · 교사용",
+      "meta": "공통 기본안 교사용 최종 배포본",
+      "description": "공통 기본안 교사용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_공통기본안_교사용.zip",
+      "label": "교사용 ZIP 다운로드"
+    },
+    {
+      "title": "공통 기본안 · 학습자용",
+      "meta": "공통 기본안 학습자용 최종 배포본",
+      "description": "공통 기본안 학습자용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_공통기본안_학습자용.zip",
+      "label": "학습자용 ZIP 다운로드"
+    },
+    {
+      "title": "고1 심화안 · 교사용",
+      "meta": "고1 심화안 교사용 최종 배포본",
+      "description": "고1 심화안 교사용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_1학년_교사용.zip",
+      "label": "교사용 ZIP 다운로드"
+    },
+    {
+      "title": "고1 심화안 · 학습자용",
+      "meta": "고1 심화안 학습자용 최종 배포본",
+      "description": "고1 심화안 학습자용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_1학년_학습자용.zip",
+      "label": "학습자용 ZIP 다운로드"
+    },
+    {
+      "title": "고2 심화안 · 교사용",
+      "meta": "고2 심화안 교사용 최종 배포본",
+      "description": "고2 심화안 교사용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_2학년_교사용.zip",
+      "label": "교사용 ZIP 다운로드"
+    },
+    {
+      "title": "고2 심화안 · 학습자용",
+      "meta": "고2 심화안 학습자용 최종 배포본",
+      "description": "고2 심화안 학습자용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_2학년_학습자용.zip",
+      "label": "학습자용 ZIP 다운로드"
+    },
+    {
+      "title": "고3 심화안 · 교사용",
+      "meta": "고3 심화안 교사용 최종 배포본",
+      "description": "고3 심화안 교사용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_3학년_교사용.zip",
+      "label": "교사용 ZIP 다운로드"
+    },
+    {
+      "title": "고3 심화안 · 학습자용",
+      "meta": "고3 심화안 학습자용 최종 배포본",
+      "description": "고3 심화안 학습자용 최종 배포본 자료를 ZIP 파일로 제공합니다.",
+      "href": "/downloads/school/high-school/고등학교_3학년_학습자용.zip",
+      "label": "학습자용 ZIP 다운로드"
+    }
+  ],
   "groups": [
     {
       "title": "공통 기본안 · 교사용 개별 자료",
