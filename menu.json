@@ -1,0 +1,132 @@
+{
+  "siteTitle": "미디어 리터러시 자료실",
+  "menus": [
+    {
+      "label": "홈",
+      "href": "/",
+      "items": []
+    },
+    {
+      "label": "프로젝트 안내",
+      "items": [
+        {
+          "label": "프로젝트 소개",
+          "href": "/document.html?file=project%2F%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C.md"
+        },
+        {
+          "label": "개발 체계와 기준",
+          "href": "/document.html?file=project%2F%EA%B0%9C%EB%B0%9C%EC%B2%B4%EA%B3%84%EC%99%80%EA%B8%B0%EC%A4%80.md"
+        },
+        {
+          "label": "자료 이용 안내",
+          "href": "/document.html?file=project%2F%EC%9E%90%EB%A3%8C%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4.md"
+        }
+      ]
+    },
+    {
+      "label": "자료실",
+      "items": [
+        {
+          "label": "연구문헌",
+          "href": "/library/research.html",
+          "page": {
+            "path": "library/research.html",
+            "title": "연구문헌",
+            "description": "미디어 리터러시 관련 학술논문, 연구보고서, 단행본 자료를 살펴봅니다.",
+            "category": "자료실"
+          }
+        },
+        {
+          "label": "기관 발행자료",
+          "href": "/library/institutions.html",
+          "page": {
+            "path": "library/institutions.html",
+            "title": "기관 발행자료",
+            "description": "정부·공공기관·교육기관에서 발행한 정책자료와 교육자료를 살펴봅니다.",
+            "category": "자료실"
+          }
+        },
+        {
+          "label": "최근 이슈",
+          "href": "/library/issues.html",
+          "page": {
+            "path": "library/issues.html",
+            "title": "최근 이슈",
+            "description": "미디어 환경의 변화와 사회적 쟁점을 미디어 리터러시 관점에서 살펴봅니다.",
+            "category": "자료실"
+          }
+        }
+      ]
+    },
+    {
+      "label": "교육 분야",
+      "items": [
+        {
+          "label": "공교육",
+          "href": "/categories/school.html",
+          "description": "초등교육 · 중학교육 · 고등학교육"
+        },
+        {
+          "label": "평생교육",
+          "href": "/categories/lifelong.html",
+          "description": "성인 · 시민 · 도서관·문화기관 교육"
+        },
+        {
+          "label": "직업·산업교육",
+          "href": "/categories/vocational.html",
+          "description": "직무 · 산업별 · 디지털 역량교육",
+          "page": {
+            "path": "categories/vocational.html",
+            "title": "직업·산업교육",
+            "description": "직무와 산업 현장의 요구를 반영한 미디어 리터러시 교육 자료를 살펴봅니다.",
+            "category": "교육 분야"
+          }
+        },
+        {
+          "label": "공공·지역사회교육",
+          "href": "/categories/community.html",
+          "description": "공공기관 · 지역사회 · 복지기관 교육",
+          "page": {
+            "path": "categories/community.html",
+            "title": "공공·지역사회교육",
+            "description": "공공기관과 지역사회, 복지기관 등에서 활용할 수 있는 미디어 리터러시 교육 자료를 살펴봅니다.",
+            "category": "교육 분야"
+          }
+        }
+      ]
+    },
+    {
+      "label": "주제별 자료",
+      "items": [
+        {
+          "label": "장애인 미디어교육",
+          "href": "/categories/disability.html"
+        },
+        {
+          "label": "다문화교육",
+          "href": "/categories/multicultural.html"
+        },
+        {
+          "label": "여성·성평등",
+          "href": "/categories/gender.html",
+          "page": {
+            "path": "categories/gender.html",
+            "title": "여성·성평등",
+            "description": "성평등과 재현, 미디어 속 성별 고정관념을 비판적으로 살펴보는 교육 자료입니다.",
+            "category": "주제별 자료"
+          }
+        },
+        {
+          "label": "민주주의·노동 등 주제",
+          "href": "/categories/topics.html",
+          "page": {
+            "path": "categories/topics.html",
+            "title": "민주주의·노동 등 주제",
+            "description": "민주주의, 노동, 정체성 등 다양한 사회 주제를 미디어 리터러시 관점에서 탐구합니다.",
+            "category": "주제별 자료"
+          }
+        }
+      ]
+    }
+  ]
+}
