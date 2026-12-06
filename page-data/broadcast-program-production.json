@@ -1,0 +1,90 @@
+{
+  "title": "방송프로그램 제작",
+  "eyebrow": "TOPIC-BASED COURSE",
+  "description": "방송프로그램의 기획과 제작 과정을 이해하고, 팀별 토의와 협업으로 프로그램을 기획·구성·제작하는 프로젝트형 교육과정.",
+  "breadcrumb": [
+    {
+      "label": "홈",
+      "href": "/"
+    },
+    {
+      "label": "주제별교육",
+      "href": "/categories/topics.html"
+    },
+    {
+      "label": "방송프로그램 제작"
+    }
+  ],
+  "notice": "공통 기본안입니다. 교육 대상·운영기관·총차시·차시별 시간·장비 및 접근 지원 조건은 실제 운영 환경에 맞게 조정해야 합니다. 프로젝트 개발수업형과 토의학습을 적극 반영하고, 수업지도안은 가네 9가지 수업사태를 바탕으로 구성합니다.",
+  "downloads": [
+    {
+      "title": "교사용 자료 묶음",
+      "meta": "운영안 및 홍보기획 · 수업계획서 · 수업지도안 · 교수활동지 · 교수자용 평가자료",
+      "description": "교수자가 교육을 운영하고 수업을 설계·진행·평가할 때 사용하는 5종 자료입니다.",
+      "href": "/downloads/topic-based-education/방송프로그램_제작_교사용.zip",
+      "label": "교사용 ZIP 다운로드"
+    },
+    {
+      "title": "학습자용 자료 묶음",
+      "meta": "학생활동지 · 학생용 평가자료",
+      "description": "학습자의 프로젝트 수행 기록, 자기·동료 평가와 성찰에 사용하는 2종 자료입니다.",
+      "href": "/downloads/topic-based-education/방송프로그램_제작_학습자용.zip",
+      "label": "학습자용 ZIP 다운로드"
+    }
+  ],
+  "groups": [
+    {
+      "title": "교사용 개별 자료",
+      "items": [
+        [
+          "운영안 및 홍보기획",
+          "운영안_및_홍보기획",
+          "운영안 및 홍보기획의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%EC%9A%B4%EC%98%81%EC%95%88_%EB%B0%8F_%ED%99%8D%EB%B3%B4%EA%B8%B0%ED%9A%8D.md"
+        ],
+        [
+          "수업계획서",
+          "수업계획서",
+          "수업계획서의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%EC%88%98%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C.md"
+        ],
+        [
+          "수업지도안",
+          "수업지도안",
+          "수업지도안의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%EC%88%98%EC%97%85%EC%A7%80%EB%8F%84%EC%95%88.md"
+        ],
+        [
+          "교수활동지",
+          "교수활동지",
+          "교수활동지의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%EA%B5%90%EC%88%98%ED%99%9C%EB%8F%99%EC%A7%80.md"
+        ],
+        [
+          "평가자료(교수자용)",
+          "평가자료_교수자용",
+          "평가자료(교수자용)의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%ED%8F%89%EA%B0%80%EC%9E%90%EB%A3%8C_%EA%B5%90%EC%88%98%EC%9E%90%EC%9A%A9.md"
+        ]
+      ]
+    },
+    {
+      "title": "학습자용 개별 자료",
+      "items": [
+        [
+          "학생활동지",
+          "학생활동지",
+          "학생활동지의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%ED%95%99%EC%83%9D%ED%99%9C%EB%8F%99%EC%A7%80.md"
+        ],
+        [
+          "평가자료(학생용)",
+          "평가자료_학생용",
+          "평가자료(학생용)의 구성과 실제 활용 내용을 확인할 수 있습니다.",
+          "/document.html?file=resources%2Ftopic-based-education%2Fbroadcast-program-production%2F%ED%8F%89%EA%B0%80%EC%9E%90%EB%A3%8C_%ED%95%99%EC%83%9D%EC%9A%A9.md"
+        ]
+      ]
+    }
+  ],
+  "closingNote": "ZIP 생성과 파일 무결성 확인은 실제 수업 운영, 접근성 또는 교육 효과 검증을 의미하지 않습니다. 실제 적용 전 교육기관의 운영 조건과 학습자의 접근 지원 필요를 확인하십시오."
+}
