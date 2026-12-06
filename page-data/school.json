@@ -1,0 +1,47 @@
+{
+  "title": "학교교육",
+  "eyebrow": "SCHOOL EDUCATION",
+  "description": "초등학교·중학교·고등학교 학교급별 미디어 리터러시 교육자료와 이용 안내를 확인할 수 있습니다.",
+  "breadcrumb": [
+    {
+      "label": "홈",
+      "href": "/"
+    },
+    {
+      "label": "교육 분야"
+    },
+    {
+      "label": "학교교육"
+    }
+  ],
+  "intro": "학교교육 자료는 2022 개정 교육과정과 미디어 리터러시 공통 역량 프레임워크를 바탕으로 개발합니다. 각 학교급 안내 페이지에서 자료의 구성과 활용 방법을 확인할 수 있습니다.",
+  "sections": [
+    {
+      "title": "학교급별 자료 안내",
+      "cards": [
+        {
+          "tag": "ELEMENTARY",
+          "title": "초등학교",
+          "description": "초등학교 교육자료 구성과 이용 안내",
+          "linkLabel": "안내 페이지 보기",
+          "href": "/school/elementary/guide.html"
+        },
+        {
+          "tag": "MIDDLE SCHOOL",
+          "title": "중학교",
+          "description": "중학교 공통 기본안·학년별 심화안 구성과 이용 안내",
+          "linkLabel": "안내 페이지 보기",
+          "href": "/school/middle/guide.html"
+        },
+        {
+          "tag": "HIGH SCHOOL",
+          "title": "고등학교",
+          "description": "고등학교 공통 기본안·학년별 심화안 구성과 이용 안내",
+          "linkLabel": "안내 페이지 보기",
+          "href": "/school/high-school/guide.html"
+        }
+      ]
+    }
+  ],
+  "footerTitle": "미디어 리터러시 교육 자료실"
+}
