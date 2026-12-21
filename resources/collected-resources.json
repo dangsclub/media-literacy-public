@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21",
-  "description": "비공개 연구자료 목록에서 원문 링크가 있는 항목을 공개용 메타데이터로 제공. 자료 원문은 발행기관·원출처에서 확인합니다.",
+  "updatedAt": "2026-12-22",
+  "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
-    "문헌자료": 7,
-    "기관발표자료": 33,
-    "기사목록": 3
+    "문헌자료": 8,
+    "기관발표자료": 34,
+    "기사목록": 6
   },
   "items": [
     {
@@ -90,6 +90,18 @@
       "url": "https://doi.org/10.1787/6b87f585-en",
       "areas": "평생교육",
       "collectedOn": "2026-12-14"
+    },
+    {
+      "id": "LIT-016",
+      "category": "문헌자료",
+      "title": "AI answers, you decide: Teaching Media and Information Literacy in AI-Mediated Information Environments",
+      "author": "Anne Leppäjärvi",
+      "publisher": "UNESCO",
+      "date": "2026",
+      "type": "국제 교육·미디어정보 리터러시 가이드",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000400013_eng",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-22"
     },
     {
       "id": "INS-001",
@@ -488,6 +500,18 @@
       "collectedOn": "2026-12-14"
     },
     {
+      "id": "INS-041",
+      "category": "기관발표자료",
+      "title": "2026년 제19호 데이터로 보는 디지털새싹 5년(2022~2026): 누적 110만 명, 무엇이 달라졌나",
+      "author": "교육데이터정책과",
+      "publisher": "교육부",
+      "date": "2026-11-30",
+      "type": "정책·사업 연구보고서",
+      "url": "https://www.korea.kr/archive/expDocView.do?docId=41968",
+      "areas": "학교교육·장애인 미디어리터러시",
+      "collectedOn": "2026-12-22"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -522,6 +546,42 @@
       "url": "https://www.unicri.org/index.php/Deepfakes-threats-victims-and-detection-challenge-Dec-2026",
       "areas": "주제별교육",
       "collectedOn": "2026-12-14"
+    },
+    {
+      "id": "ART-004",
+      "category": "기사목록",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "author": "NIST",
+      "publisher": "National Institute of Standards and Technology",
+      "date": "2026-12-17",
+      "type": "공공 연구기관 온라인 뉴스·기술 동향",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-22"
+    },
+    {
+      "id": "ART-005",
+      "category": "기사목록",
+      "title": "Two decades of the UN Disability Convention: 20 ways the media can advance equality",
+      "author": "UNESCO",
+      "publisher": "UNESCO",
+      "date": "2026-12-01",
+      "type": "국제기구 온라인 기사·실천 안내",
+      "url": "https://www.unesco.org/en/articles/two-decades-un-disability-convention-20-ways-media-can-advance-equality",
+      "areas": "장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2026-12-22"
+    },
+    {
+      "id": "ART-006",
+      "category": "기사목록",
+      "title": "Students Call for Better AI and Media Literacy Education",
+      "author": "백두산",
+      "publisher": "Aju Press",
+      "date": "2026-12-14",
+      "type": "언론 보도",
+      "url": "https://www.ajupress.com/view/20261214164870729",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-22"
     }
   ]
 }
