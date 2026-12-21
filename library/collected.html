@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정기 수집 자료 | 미디어 리터러시 자료실</title>
+<meta name="description" content="미디어 리터러시 관련 연구문헌, 기관 발행자료, 최근 이슈를 정기 수집해 원문 출처와 함께 제공합니다.">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/archive.css">
+<style>
+.collection-intro{margin:22px 0;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.collection-tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;margin:20px 0}
+.collection-tools input,.collection-tools select{width:100%;min-height:46px;border:1px solid #b9c7d9;border-radius:9px;padding:10px 13px;background:#fff;color:var(--ink);font:inherit}
+.collection-count{font-size:.9rem;color:var(--muted);align-self:center}
+.collection-group{margin:30px 0}
+.collection-group h2{font-size:1.3rem;margin:0 0 13px;display:flex;justify-content:space-between;gap:12px}
+.collection-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.collection-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.collection-card h3{font-size:1.02rem;line-height:1.55;margin:0 0 9px}
+.collection-card h3 a{color:#203b60;text-underline-offset:3px}
+.collection-meta{font-size:.87rem;line-height:1.65;color:var(--muted);margin:0 0 9px}
+.collection-area{font-size:.82rem;color:#526984;margin:8px 0}
+.collection-open{display:inline-block;margin-top:7px;font-weight:700;font-size:.9rem}
+.collection-empty{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:22px;color:var(--muted)}
+.collection-updated{font-size:.82rem;color:var(--muted);margin-top:10px}
+@media(max-width:600px){.collection-tools{grid-template-columns:1fr}.collection-card{padding:15px}}
+</style></head>
+<body><a class="skip-link" href="#collection-main">본문 바로가기</a><div id="shared-site-header"></div>
+<div class="wrap"><div class="crumb"><a href="/">홈</a> › 자료실 › 정기 수집 자료</div></div>
+<section class="hero"><div class="wrap"><div class="eyebrow">UPDATED RESOURCE COLLECTION</div><h1>정기 수집 자료</h1><p>미디어 리터러시 교육·연구와 관련된 문헌, 기관 발행자료, 최근 이슈를 모아 원문 출처로 연결합니다.</p></div></section>
+<main class="main" id="collection-main"><div class="wrap">
+<div class="collection-intro"><strong>자료 이용 안내</strong><p>이 목록은 프로젝트의 정기 자료 수집 결과를 바탕으로 자동 갱신됩니다. 자료명·발행기관·발행일 등은 수집 시점의 기록이며, 최신 정보와 원문 이용 조건은 각 발행기관 및 원출처에서 확인해 주세요. 공개자료실은 자료의 원문 파일을 재배포하지 않고 출처 링크를 제공합니다.</p><p class="collection-updated" id="collection-updated">자료 목록을 불러오고 있습니다.</p></div>
+<div class="collection-tools"><input id="collection-search" type="search" placeholder="자료명·기관·유형 검색" aria-label="자료 검색"><select id="collection-category" aria-label="자료 유형 선택"><option value="">전체 자료</option><option value="문헌자료">문헌자료</option><option value="기관발표자료">기관 발행자료</option><option value="기사목록">기사·최근 이슈</option></select><div class="collection-count" id="collection-count" aria-live="polite"></div></div>
+<div id="collection-results"><p class="collection-empty">자료 목록을 불러오고 있습니다.</p></div>
+<div class="docnav"><a href="/">← 자료실 첫 화면</a><a href="/library/research.html">연구문헌 보기 →</a></div>
+</div></main><footer class="foot"><div class="wrap">미디어 리터러시 자료실</div></footer>
+<script src="/assets/header.js"></script><script src="/assets/collected-resources.js"></script></body></html>
