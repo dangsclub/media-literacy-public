@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
-    "문헌자료": 8,
+    "문헌자료": 10,
     "기관발표자료": 34,
-    "기사목록": 6
+    "기사목록": 7
   },
   "items": [
     {
@@ -102,6 +102,30 @@
       "url": "https://unesdoc.unesco.org/ark:/48223/pf0000400013_eng",
       "areas": "학교교육·평생교육·주제별교육",
       "collectedOn": "2026-12-22"
+    },
+    {
+      "id": "LIT-017",
+      "category": "문헌자료",
+      "title": "Media Literacy, Accessibility and Support among People with Cognitive Challenges: A Systematic Review",
+      "author": "Cátia Casimiro·Carla Sousa·Alícia Yan·Claudilene Perim·Amanda Cei Santos Pirola·Ana Filipa Oliveira",
+      "publisher": "Media Literacy and Academic Research",
+      "date": "2026-12-15",
+      "type": "체계적 문헌고찰",
+      "url": "https://doi.org/10.34135/mlar-26-02-11",
+      "areas": "장애인 미디어리터러시",
+      "collectedOn": "2026-12-23"
+    },
+    {
+      "id": "LIT-018",
+      "category": "문헌자료",
+      "title": "생성형 인공지능을 활용한 미디어 리터러시 교육 프로그램 개발 및 효과 분석",
+      "author": "조민교·이영호",
+      "publisher": "한국컴퓨터교육학회",
+      "date": "2026-07-31",
+      "type": "학술논문",
+      "url": "https://doi.org/10.32431/kace.2026.29.7.010",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-23"
     },
     {
       "id": "INS-001",
@@ -582,6 +606,18 @@
       "url": "https://www.ajupress.com/view/20261214164870729",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-22"
+    },
+    {
+      "id": "ART-007",
+      "category": "기사목록",
+      "title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks",
+      "author": "Laura Pappano",
+      "publisher": "The Hechinger Report",
+      "date": "2026-12-18",
+      "type": "교육 전문 비영리 언론 보도",
+      "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-23"
     }
   ]
 }
