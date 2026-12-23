@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
     "문헌자료": 10,
     "기관발표자료": 34,
-    "기사목록": 7
+    "기사목록": 9
   },
   "items": [
     {
@@ -618,6 +618,30 @@
       "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-23"
+    },
+    {
+      "id": "ART-008",
+      "category": "기사목록",
+      "title": "The human side of digital media literacy",
+      "author": "Kathlyn Clore",
+      "publisher": "European School Education Platform",
+      "date": "2026-10-26",
+      "type": "기관 발행 온라인 전문가 해설",
+      "url": "https://school-education.ec.europa.eu/en/discover/expert-views/human-side-digital-media-literacy",
+      "areas": "학교교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "ART-009",
+      "category": "기사목록",
+      "title": "Fake AI Images Are Targeting Students and Teachers. Schools Aren’t Prepared",
+      "author": "Olina Banerji",
+      "publisher": "Education Week",
+      "date": "2026-11-04",
+      "type": "교육 전문 언론 보도·조사 결과 해설",
+      "url": "https://www.edweek.org/leadership/fake-ai-images-are-targeting-students-and-teachers-schools-arent-prepared/2026/11",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-24"
     }
   ]
 }
