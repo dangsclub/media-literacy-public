@@ -3,8 +3,8 @@
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
     "문헌자료": 10,
-    "기관발표자료": 34,
-    "기사목록": 9
+    "기관발표자료": 36,
+    "기사목록": 13
   },
   "items": [
     {
@@ -536,6 +536,30 @@
       "collectedOn": "2026-12-22"
     },
     {
+      "id": "INS-042",
+      "category": "기관발표자료",
+      "title": "소외계층을 위한 미디어 기본사회 실현 종합계획 발표",
+      "author": "방송미디어통신위원회",
+      "publisher": "방송미디어통신위원회",
+      "date": "2026-12-23",
+      "type": "국가 정책 종합계획 보도자료",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795234&pWise=mSub&pWiseSub=C3",
+      "areas": "장애인 미디어리터러시·평생교육·주제별교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "INS-043",
+      "category": "기관발표자료",
+      "title": "시각장애인 의견을 AI 설명 기준으로 바꾸는 절차 개발",
+      "author": "서울대학교 간호대학·융합과학기술대학원 공동연구팀",
+      "publisher": "서울대학교",
+      "date": "2026-11-09",
+      "type": "대학 공식 연구성과 보도자료",
+      "url": "https://new.snu.ac.kr/snunow/press?bbsidx=179054&md=v",
+      "areas": "장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -641,6 +665,54 @@
       "type": "교육 전문 언론 보도·조사 결과 해설",
       "url": "https://www.edweek.org/leadership/fake-ai-images-are-targeting-students-and-teachers-schools-arent-prepared/2026/11",
       "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "ART-010",
+      "category": "기사목록",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "author": "NIST",
+      "publisher": "National Institute of Standards and Technology",
+      "date": "2026-12-17",
+      "type": "공공 연구기관 온라인 뉴스·기술 동향",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "ART-011",
+      "category": "기사목록",
+      "title": "Two decades of the UN Disability Convention: The right to information becomes reality",
+      "author": "Communication University of China",
+      "publisher": "UNESCO",
+      "date": "2026-12-11",
+      "type": "국제기구 온라인 기사·행사 해설",
+      "url": "https://www.unesco.org/en/articles/two-decades-un-disability-convention-right-information-becomes-reality",
+      "areas": "장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "ART-012",
+      "category": "기사목록",
+      "title": "UNESCO launches new Guidelines on integrating digital and AI issues into the Universal Periodic Review",
+      "author": "Luiz Guimarães",
+      "publisher": "UNESCO",
+      "date": "2026-12-10",
+      "type": "국제기구 온라인 정책·연구 해설 기사",
+      "url": "https://www.unesco.org/en/articles/unesco-launches-new-guidelines-integrating-digital-and-ai-issues-universal-periodic-review",
+      "areas": "평생교육·주제별교육",
+      "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "ART-013",
+      "category": "기사목록",
+      "title": "장애인복지시설 종사자 42%, 업무자료 AI 입력 경험",
+      "author": "박석희",
+      "publisher": "뉴시스",
+      "date": "2026-12-17",
+      "type": "언론 보도·현장 조사 결과 해설",
+      "url": "https://files.newsis.com/view/NISX20261217_0003913882",
+      "areas": "장애인 미디어리터러시·평생교육·주제별교육",
       "collectedOn": "2026-12-24"
     }
   ]
