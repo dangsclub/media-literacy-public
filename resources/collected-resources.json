@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
-    "문헌자료": 10,
-    "기관발표자료": 36,
-    "기사목록": 13
+    "문헌자료": 12,
+    "기관발표자료": 37,
+    "기사목록": 14
   },
   "items": [
     {
@@ -126,6 +126,30 @@
       "url": "https://doi.org/10.32431/kace.2026.29.7.010",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-23"
+    },
+    {
+      "id": "LIT-019",
+      "category": "문헌자료",
+      "title": "Report on the use of AI and ICT to support the inclusion of children with autism, ADHD and learning disabilities",
+      "author": "May Agius",
+      "publisher": "UNESCO Institute for Information Technologies in Education",
+      "date": "2026-11-30",
+      "type": "국제 연구보고서",
+      "url": "https://www.unesco.org/en/articles/report-use-ai-and-ict-support-inclusion-children-autism-adhd-and-learning-disabilities",
+      "areas": "학교교육·장애인 미디어리터러시",
+      "collectedOn": "2026-12-25"
+    },
+    {
+      "id": "LIT-020",
+      "category": "문헌자료",
+      "title": "Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education",
+      "author": "OECD·European Commission",
+      "publisher": "OECD Publishing",
+      "date": "2026-06-18",
+      "type": "국제 AI 리터러시 프레임워크 보고서",
+      "url": "https://doi.org/10.1787/65cd27d4-en",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-25"
     },
     {
       "id": "INS-001",
@@ -560,6 +584,18 @@
       "collectedOn": "2026-12-24"
     },
     {
+      "id": "INS-044",
+      "category": "기관발표자료",
+      "title": "Recommendation CM/Rec(2026)12 of the Committee of Ministers to member States on artificial intelligence literacy",
+      "author": "Council of Europe Committee of Ministers",
+      "publisher": "Council of Europe",
+      "date": "2026-09-02",
+      "type": "국제기구 각료위원회 권고",
+      "url": "https://www.coe.int/en/web/education/-/recommendation-cm/rec-2026-12-of-the-committee-of-ministers-to-member-states-on-artificial-intelligence-literacy",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-25"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -714,6 +750,18 @@
       "url": "https://files.newsis.com/view/NISX20261217_0003913882",
       "areas": "장애인 미디어리터러시·평생교육·주제별교육",
       "collectedOn": "2026-12-24"
+    },
+    {
+      "id": "ART-014",
+      "category": "기사목록",
+      "title": "How primary schools could teach pupils to spot online conspiracy theories",
+      "author": "Richard Adams",
+      "publisher": "The Guardian",
+      "date": "2026-12-01",
+      "type": "언론 보도·교육과정 개편 및 조사 결과 해설",
+      "url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-25"
     }
   ]
 }
