@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
     "문헌자료": 12,
     "기관발표자료": 37,
-    "기사목록": 14
+    "기사목록": 18
   },
   "items": [
     {
@@ -762,6 +762,54 @@
       "url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-25"
+    },
+    {
+      "id": "ART-015",
+      "category": "기사목록",
+      "title": "New Framework Addresses the Emotional Implications of AI Use in Schools",
+      "author": "Jennifer Vilcarino",
+      "publisher": "Education Week",
+      "date": "2026-12-16",
+      "type": "교육 전문 언론 보도",
+      "url": "https://www.edweek.org/technology/new-framework-addresses-the-emotional-implications-of-ai-use-in-schools/2026/12",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-26"
+    },
+    {
+      "id": "ART-016",
+      "category": "기사목록",
+      "title": "Harvard Researchers Map 2,000 AI Studies and Find Young Learners Left Out",
+      "author": "Lauraine Langreo",
+      "publisher": "Education Week",
+      "date": "2026-12-14",
+      "type": "교육 전문 언론 보도·연구동향 해설",
+      "url": "https://www.edweek.org/technology/harvard-researchers-map-2-000-ai-studies-and-find-young-learners-left-out/2026/12",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-26"
+    },
+    {
+      "id": "ART-017",
+      "category": "기사목록",
+      "title": "Digital Economy Forum Holds Seminar on Detecting AI Disinformation",
+      "author": "SBS World News",
+      "publisher": "SBS",
+      "date": "2026-12-23",
+      "type": "언론 보도·전문가 세미나 해설",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008906915",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-26"
+    },
+    {
+      "id": "ART-018",
+      "category": "기사목록",
+      "title": "Regional Media and Information Literacy Week 2026",
+      "author": "UNESCO",
+      "publisher": "UNESCO",
+      "date": "2026-11-02",
+      "type": "국제기구 온라인 행사·정책 해설",
+      "url": "https://www.unesco.org/en/articles/regional-media-and-information-literacy-week-2026",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-26"
     }
   ]
 }
