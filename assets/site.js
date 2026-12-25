@@ -102,7 +102,7 @@
         banner.hidden=false;
       }
       hero.querySelectorAll('.scene-particle').forEach(el=>el.remove());
-      const special=findSpecialDay(now);
+      
       const symbols = special ? [special.symbol,special.symbol,special.symbol,special.symbol,special.symbol] : weather==='rain' ? ['│','│','│','│','│','│'] : weather==='snow' || season==='winter' ? ['❄','❅','❆','❄','❅','❆'] : season==='spring' ? ['✿','❀','✿','❀','✿'] : season==='autumn' ? ['🍂','🍁','🍂','🍁','🍂'] : season==='summer' ? ['✦','✧','✦','✧'] : ['✧','✦','✧'];
       hero.querySelectorAll('.special-scene-art').forEach(el=>el.remove());
       if (special) {
