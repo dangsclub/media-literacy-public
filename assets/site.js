@@ -33,7 +33,7 @@
       const dateNode = document.getElementById('visitor-date');
       if (greetingNode) greetingNode.textContent = greeting + ' · ' + dayNote;
       if (dateNode) dateNode.textContent = new Intl.DateTimeFormat('ko-KR', {
-        timeZone: 'Asia/Seoul', year: 'numeric', month: 'long', day: 'numeric',
+        year: 'numeric', month: 'long', day: 'numeric',
         weekday: 'long', hour: '2-digit', minute: '2-digit'
       }).format(now);
     };
