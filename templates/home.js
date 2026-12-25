@@ -9,6 +9,7 @@
       <section class="home-hero">
         <div class="home-hero-inner">
           <div class="home-hero-copy">
+            <div class="visitor-context" id="visitor-context" aria-live="polite"><span id="visitor-greeting">오늘도 미디어를 제대로 들여다보는 하루</span><span class="visitor-context-divider">·</span><time id="visitor-date"></time><span class="visitor-context-divider">·</span><span id="visitor-weather">날씨 정보는 위치 권한을 허용하면 표시됩니다</span></div>
             <p class="home-eyebrow">${esc(hero.eyebrow)}</p>
             <h1>${lines(hero.title)}</h1>
             <p class="home-hero-description">${lines(hero.description)}</p>
