@@ -86,21 +86,26 @@
       weatherNode.textContent = '현재 위치 날씨 확인 중…';
       navigator.geolocation.getCurrentPosition(async position => {
         try {
-          const {latitude, longitude} = position.coords;\n          let city = '';\n          try { const geo = await fetch('https://geocoding-api.open-meteo.com/v1/reverse?latitude='+latitude+'&longitude='+longitude+'&language=ko&format=json'); const gd=await geo.json(); city=gd.results?.[0]?.city || gd.results?.[0]?.name || ''; } catch (_) {}
+          const {latitude, longitude} = position.coords;
+          let city = '';
+          try { const geo = await fetch('https://geocoding-api.open-meteo.com/v1/reverse?latitude='+latitude+'&longitude='+longitude+'&language=ko&format=json'); const gd=await geo.json(); city=gd.results?.[0]?.city || gd.results?.[0]?.name || ''; } catch (_) {}
           const url = 'https://api.open-meteo.com/v1/forecast?latitude=' + encodeURIComponent(latitude) +
             '&longitude=' + encodeURIComponent(longitude) + '&current=temperature_2m,apparent_temperature,weather_code&timezone=auto';
           const response = await fetch(url, {cache:'no-store'});
           if (!response.ok) throw new Error('weather request');
           const result = await response.json();
           const current = result.current;
-          const code = current.weather_code; const weatherKey = [0,1].includes(code) ? 'clear' : [2,3,45,48].includes(code) ? 'cloudy' : [51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99].includes(code) ? 'rain' : [71,73,75,77,85,86].includes(code) ? 'snow' : 'unknown';\n          applyScene(weatherKey, city);\n          weatherNode.textContent = '내 위치 날씨 · ' + weatherLabel(current.weather_code) +
+          const code = current.weather_code; const weatherKey = [0,1].includes(code) ? 'clear' : [2,3,45,48].includes(code) ? 'cloudy' : [51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99].includes(code) ? 'rain' : [71,73,75,77,85,86].includes(code) ? 'snow' : 'unknown';
+          applyScene(weatherKey, city);
+          weatherNode.textContent = (city ? city + ' · ' : '내 위치 · ') + weatherLabel(current.weather_code) +
             ' · ' + Math.round(current.temperature_2m) + '°C (체감 ' +
             Math.round(current.apparent_temperature) + '°C)';
         } catch (_) {
           weatherNode.textContent = '현재 위치의 날씨를 불러오지 못했습니다';
         }
       }, () => {
-        applyScene('unknown');\n        weatherNode.textContent = '위치 권한이 없어 날씨를 표시하지 않습니다';
+        applyScene('unknown');
+        weatherNode.textContent = '위치 권한이 없어 날씨를 표시하지 않습니다';
       }, {enableHighAccuracy:false, timeout:8000, maximumAge:600000});
     } else if (weatherNode) {
       weatherNode.textContent = '이 브라우저에서는 위치 기반 날씨를 지원하지 않습니다';
