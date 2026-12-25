@@ -779,3 +779,10 @@ a {
  .category-item:last-child{border-bottom:0}
  .cat-icon{margin-bottom:4px}
 }
+
+
+/* 방문자 위치·시간·날짜 컨텍스트 */
+.visitor-context{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 24px;color:#c6d9ee;font-size:.76rem;font-weight:600;line-height:1.7;letter-spacing:-.01em}
+.visitor-context-divider{color:#7295b9}
+#visitor-weather{color:#e4effb}
+@media(max-width:560px){.visitor-context{font-size:.7rem;gap:6px;margin-bottom:18px}}
