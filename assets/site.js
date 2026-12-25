@@ -8,6 +8,48 @@
     ]);
     if (!window.SiteTemplates?.home) throw new Error('home template');
     root.innerHTML = window.SiteTemplates.home(data, config);
+    const hero = document.querySelector('.home-hero');
+    const seasonFor = (month) => month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+    const specialDates = {
+      '2-13': ['세계 라디오의 날', '방송과 소리 미디어를 새롭게 살펴보세요.', '/categories/topics.html'],
+      '4-23': ['세계 책과 저작권의 날', '읽기와 저작권, 창작의 가치를 생각해 보세요.', '/library/research.html'],
+      '5-3': ['세계 언론 자유의 날', '언론의 자유와 책임 있는 정보 이용을 살펴보세요.', '/library/collected.html'],
+      '5-17': ['세계 정보통신의 날', '디지털 사회와 정보 접근의 의미를 살펴보세요.', '/categories/school.html'],
+      '9-8': ['세계 문해의 날', '정보를 읽고 이해하고 판단하는 힘을 키워보세요.', '/categories/school.html'],
+      '11-20': ['세계 어린이의 날', '어린이의 미디어 권리와 안전을 생각해 보세요.', '/categories/school.html'],
+      '12-10': ['세계 인권의 날', '디지털 환경에서의 권리와 책임을 살펴보세요.', '/categories/disability.html']
+    };
+    const applyScene = (weather='unknown', city='') => {
+      if (!hero) return;
+      const now = new Date(), hour = now.getHours(), month = now.getMonth();
+      const time = hour < 6 || hour >= 20 ? 'night' : hour < 11 ? 'morning' : hour < 17 ? 'day' : 'evening';
+      const season = seasonFor(month), weekend = now.getDay() === 0 || now.getDay() === 6;
+      hero.dataset.time = time; hero.dataset.season = season; hero.dataset.weather = weather;
+      hero.dataset.daytype = weekend ? 'weekend' : 'weekday';
+      hero.classList.toggle('is-special-day', !!specialDates[(month+1)+'-'+now.getDate()]);
+      const key = (month+1)+'-'+now.getDate(), event = specialDates[key];
+      let banner = document.getElementById('daily-feature');
+      if (!banner) {
+        banner = document.createElement('a'); banner.id = 'daily-feature'; banner.className = 'daily-feature';
+        const context = document.querySelector('.home-hero-copy');
+        if (context) context.insertBefore(banner, context.querySelector('.home-eyebrow'));
+      }
+      if (event) {
+        banner.href = event[2]; banner.innerHTML = '<span class="daily-feature-kicker">TODAY · 특별한 미디어 기념일</span><strong>'+event[0]+'</strong><span>'+event[1]+'</span>';
+        banner.hidden = false;
+      } else {
+        banner.href = weekend ? '/categories/topics.html' : '/categories/school.html';
+        banner.innerHTML = '<span class="daily-feature-kicker">'+(weekend?'WEEKEND · 생활 속 미디어':'TODAY · 교육과 연구')+'</span><strong>'+(weekend?'주말에는 미디어를 직접 만들고 함께 이야기해 보세요':'오늘의 미디어 리터러시 교육자료')+'</strong><span>'+(weekend?'주제별 프로젝트와 실천 활동을 만나보세요':'학교·평생교육 자료와 연구 근거를 살펴보세요')+'</span>';
+        banner.hidden = false;
+      }
+      hero.querySelectorAll('.scene-particle').forEach(el=>el.remove());
+      const symbols = weather==='rain' ? ['│','│','│','│','│','│'] : weather==='snow' || season==='winter' ? ['❄','❅','❆','❄','❅','❆'] : season==='spring' ? ['✿','❀','✿','❀','✿'] : season==='autumn' ? ['🍂','🍁','🍂','🍁','🍂'] : season==='summer' ? ['✦','✧','✦','✧'] : ['✧','✦','✧'];
+      const layer = document.createElement('div'); layer.className='scene-particles'; layer.setAttribute('aria-hidden','true');
+      symbols.forEach((symbol,i)=>{const p=document.createElement('span');p.className='scene-particle particle-'+i;p.textContent=symbol;layer.appendChild(p);});
+      hero.appendChild(layer);
+      if (city) hero.dataset.city=city;
+    };
+    applyScene();
     const weatherLabel = (code) => {
       if (code === 0) return '맑음';
       if ([1,2].includes(code)) return '구름 조금';
@@ -38,27 +80,27 @@
       }).format(now);
     };
     updateVisitorContext();
-    window.setInterval(updateVisitorContext, 60000);
+    window.setInterval(() => { updateVisitorContext(); applyScene(document.querySelector('.home-hero')?.dataset.weather || 'unknown'); }, 60000);
     const weatherNode = document.getElementById('visitor-weather');
     if (weatherNode && navigator.geolocation) {
       weatherNode.textContent = '현재 위치 날씨 확인 중…';
       navigator.geolocation.getCurrentPosition(async position => {
         try {
-          const {latitude, longitude} = position.coords;
+          const {latitude, longitude} = position.coords;\n          let city = '';\n          try { const geo = await fetch('https://geocoding-api.open-meteo.com/v1/reverse?latitude='+latitude+'&longitude='+longitude+'&language=ko&format=json'); const gd=await geo.json(); city=gd.results?.[0]?.city || gd.results?.[0]?.name || ''; } catch (_) {}
           const url = 'https://api.open-meteo.com/v1/forecast?latitude=' + encodeURIComponent(latitude) +
             '&longitude=' + encodeURIComponent(longitude) + '&current=temperature_2m,apparent_temperature,weather_code&timezone=auto';
           const response = await fetch(url, {cache:'no-store'});
           if (!response.ok) throw new Error('weather request');
           const result = await response.json();
           const current = result.current;
-          weatherNode.textContent = '내 위치 날씨 · ' + weatherLabel(current.weather_code) +
+          const code = current.weather_code; const weatherKey = [0,1].includes(code) ? 'clear' : [2,3,45,48].includes(code) ? 'cloudy' : [51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99].includes(code) ? 'rain' : [71,73,75,77,85,86].includes(code) ? 'snow' : 'unknown';\n          applyScene(weatherKey, city);\n          weatherNode.textContent = '내 위치 날씨 · ' + weatherLabel(current.weather_code) +
             ' · ' + Math.round(current.temperature_2m) + '°C (체감 ' +
             Math.round(current.apparent_temperature) + '°C)';
         } catch (_) {
           weatherNode.textContent = '현재 위치의 날씨를 불러오지 못했습니다';
         }
       }, () => {
-        weatherNode.textContent = '위치 권한이 없어 날씨를 표시하지 않습니다';
+        applyScene('unknown');\n        weatherNode.textContent = '위치 권한이 없어 날씨를 표시하지 않습니다';
       }, {enableHighAccuracy:false, timeout:8000, maximumAge:600000});
     } else if (weatherNode) {
       weatherNode.textContent = '이 브라우저에서는 위치 기반 날씨를 지원하지 않습니다';
