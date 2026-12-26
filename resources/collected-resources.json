@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
-    "문헌자료": 12,
-    "기관발표자료": 37,
-    "기사목록": 18
+    "문헌자료": 13,
+    "기관발표자료": 38,
+    "기사목록": 19
   },
   "items": [
     {
@@ -150,6 +150,18 @@
       "url": "https://doi.org/10.1787/65cd27d4-en",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-25"
+    },
+    {
+      "id": "LIT-021",
+      "category": "문헌자료",
+      "title": "Reframing Media and Information Literacy in AI-Mediated Information Environments: A Scoping Review",
+      "author": "Evgenia Marneri·Dimitrios E. Tzimas·Vasiliki Karamerou·Dimitrios J. Vergados",
+      "publisher": "World (MDPI)",
+      "date": "2026-12-02",
+      "type": "체계적 범위 문헌고찰",
+      "url": "https://doi.org/10.3390/world7120214",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-27"
     },
     {
       "id": "INS-001",
@@ -596,6 +608,18 @@
       "collectedOn": "2026-12-25"
     },
     {
+      "id": "INS-045",
+      "category": "기관발표자료",
+      "title": "인공지능 시대, 디지털포용의 길을 함께 묻다",
+      "author": "과학기술정보통신부 정보통신정책실 정보통신정책관 디지털포용정책팀",
+      "publisher": "과학기술정보통신부",
+      "date": "2026-12-22",
+      "type": "정부 정책·포럼 결과 보도자료",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794942",
+      "areas": "평생교육·장애인 미디어리터러시·학교교육",
+      "collectedOn": "2026-12-27"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -810,6 +834,18 @@
       "url": "https://www.unesco.org/en/articles/regional-media-and-information-literacy-week-2026",
       "areas": "학교교육·평생교육·주제별교육",
       "collectedOn": "2026-12-26"
+    },
+    {
+      "id": "ART-019",
+      "category": "기사목록",
+      "title": "Over 200 Schools Catch Students Faking Attendance Documents Using AI",
+      "author": "Bae Junhwi",
+      "publisher": "SBS World News",
+      "date": "2026-12-21",
+      "type": "언론 보도",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902825",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-27"
     }
   ]
 }
