@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
     "문헌자료": 13,
     "기관발표자료": 38,
-    "기사목록": 19
+    "기사목록": 23
   },
   "items": [
     {
@@ -846,6 +846,54 @@
       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902825",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-27"
+    },
+    {
+      "id": "ART-020",
+      "category": "기사목록",
+      "title": "98-year-old Seoul resident finds new ways to learn and create with AI",
+      "author": "Lee Kyung-min",
+      "publisher": "The Korea Times",
+      "date": "2026-12-18",
+      "type": "언론 보도·평생교육 사례",
+      "url": "https://www.koreatimes.co.kr/southkorea/education/20261218/98-year-old-seoul-resident-finds-new-ways-to-learn-and-create-with-ai?prnewsidx=73bc186f-ffaf-11ef-b492-02eed468a967",
+      "areas": "평생교육·주제별교육",
+      "collectedOn": "2026-12-28"
+    },
+    {
+      "id": "ART-021",
+      "category": "기사목록",
+      "title": "방미통위, 소외계층 미디어 접근보장법 추진…AI 활용 지원도",
+      "author": "유현민",
+      "publisher": "연합뉴스",
+      "date": "2026-12-23",
+      "type": "언론 보도",
+      "url": "https://www.yna.co.kr/view/AKR20261223170000017",
+      "areas": "장애인 미디어리터러시·평생교육·주제별교육",
+      "collectedOn": "2026-12-28"
+    },
+    {
+      "id": "ART-022",
+      "category": "기사목록",
+      "title": "'모두의 AI'라는데…\"말이 빨라서\" 스마트폰 겨우 익힌 노인들은 막막",
+      "author": "윤지오",
+      "publisher": "뉴스1",
+      "date": "2026-12-17",
+      "type": "언론 보도·현장 사례 해설",
+      "url": "https://www.news1.kr/society/incident-accident/6389461",
+      "areas": "평생교육·주제별교육",
+      "collectedOn": "2026-12-28"
+    },
+    {
+      "id": "ART-023",
+      "category": "기사목록",
+      "title": "Google and UNESCO launch the Super Creators Toolkit at Internet Governance Forum (IGF) to empower content creators in the AI era",
+      "author": "UNESCO",
+      "publisher": "UNESCO",
+      "date": "2026-12-14",
+      "type": "국제기구 온라인 기사·교육자료 해설",
+      "url": "https://www.unesco.org/en/articles/google-and-unesco-launch-super-creators-toolkit-internet-governance-forum-igf-empower-content",
+      "areas": "주제별교육·평생교육",
+      "collectedOn": "2026-12-28"
     }
   ]
 }
