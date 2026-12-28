@@ -36,7 +36,7 @@ try{
  });
  const section=document.createElement('section');
  section.className='resource-group';
- const heading=category==='문헌자료'?'연구문헌 통합 목록':'기관 발행자료 통합 목록';
+ const heading=category==='문헌자료'?'연구문헌 통합 목록':category==='기관발표자료'?'기관 발행자료 통합 목록':'기사 및 최근 이슈 통합 목록';
  section.innerHTML='<h2>'+heading+' <small>('+unique.length+')</small></h2><div class="resource-list"></div>';
  const list=section.querySelector('.resource-list');
  unique.forEach(card=>list.appendChild(card));
