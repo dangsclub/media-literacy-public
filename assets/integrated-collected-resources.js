@@ -4,7 +4,7 @@ if(!category)return;
 const main=document.querySelector('main .wrap');
 if(!main)return;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm=s=>String(s??'').trim().toLocaleLowerCase().replace(/\\s+/g,' ');
+const norm=s=>String(s??'').trim().toLocaleLowerCase().replace(/\s+/g,' ');
 const existing=[...main.querySelectorAll('.resource-card')];
 const seen=new Set();
 const unique=[];
