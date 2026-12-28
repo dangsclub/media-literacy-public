@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28",
-  "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
+  "updatedAt": "2026-12-29",
+  "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·기사 및 최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
-    "문헌자료": 13,
-    "기관발표자료": 38,
-    "기사목록": 23
+    "문헌자료": 14,
+    "기관발표자료": 40,
+    "기사목록": 25
   },
   "items": [
     {
@@ -162,6 +162,18 @@
       "url": "https://doi.org/10.3390/world7120214",
       "areas": "학교교육·평생교육·주제별교육",
       "collectedOn": "2026-12-27"
+    },
+    {
+      "id": "LIT-022",
+      "category": "문헌자료",
+      "title": "Generative AI, Media Literacy, and Perceived Cognitive Shifts in Journalism Education",
+      "author": "Abd Allah Aljalabneh",
+      "publisher": "Journalism and Media (MDPI)",
+      "date": "2026-12-14",
+      "type": "학술논문",
+      "url": "https://doi.org/10.3390/journalmedia7040260",
+      "areas": "학교교육·주제별교육",
+      "collectedOn": "2026-12-29"
     },
     {
       "id": "INS-001",
@@ -620,6 +632,30 @@
       "collectedOn": "2026-12-27"
     },
     {
+      "id": "INS-046",
+      "category": "기관발표자료",
+      "title": "미디어리 32호",
+      "author": "시청자미디어재단",
+      "publisher": "시청자미디어재단",
+      "date": "2026-11-30",
+      "type": "미디어교육 전문지",
+      "url": "https://kcmf.or.kr/KCMF/contents/KCMF030200.do?p_number=36&schM=view",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-29"
+    },
+    {
+      "id": "INS-047",
+      "category": "기관발표자료",
+      "title": "「2026 해외 미디어 동향」 통합본 발간",
+      "author": "한국언론진흥재단",
+      "publisher": "한국언론진흥재단",
+      "date": "2026-12-22",
+      "type": "기관 발행 연구·동향 간행물",
+      "url": "https://hannun.kpf.or.kr/%E3%80%8C2026-%ED%95%B4%EC%99%B8-%EB%AF%B8%EB%94%94%EC%96%B4-%EB%8F%99%ED%96%A5%E3%80%8D-%ED%86%B5%ED%95%A9%EB%B3%B8-%EB%B0%9C%EA%B0%84/",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-29"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -894,6 +930,30 @@
       "url": "https://www.unesco.org/en/articles/google-and-unesco-launch-super-creators-toolkit-internet-governance-forum-igf-empower-content",
       "areas": "주제별교육·평생교육",
       "collectedOn": "2026-12-28"
+    },
+    {
+      "id": "ART-024",
+      "category": "기사목록",
+      "title": "UNESCO and partners launch Global Media and Information Literacy Cities Chapter – Get involved!",
+      "author": "UNESCO",
+      "publisher": "UNESCO",
+      "date": "2026-12-08",
+      "type": "국제기구 온라인 기사·사업 해설",
+      "url": "https://www.unesco.org/en/articles/unesco-and-partners-launch-global-media-and-information-literacy-cities-chapter-get-involved",
+      "areas": "평생교육·장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2026-12-29"
+    },
+    {
+      "id": "ART-025",
+      "category": "기사목록",
+      "title": "AI 활용이 언론 신뢰도 높일까…언론인 71.4%는 '회의적'",
+      "author": "신창용",
+      "publisher": "연합뉴스",
+      "date": "2026-12-09",
+      "type": "언론 보도·조사 결과 해설",
+      "url": "https://www.yna.co.kr/view/AKR20261209117500005",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-29"
     }
   ]
 }
