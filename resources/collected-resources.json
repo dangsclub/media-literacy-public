@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·기사 및 최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
     "문헌자료": 14,
-    "기관발표자료": 40,
-    "기사목록": 25
+    "기관발표자료": 42,
+    "기사목록": 27
   },
   "items": [
     {
@@ -656,6 +656,30 @@
       "collectedOn": "2026-12-29"
     },
     {
+      "id": "INS-048",
+      "category": "기관발표자료",
+      "title": "「방송 분야 인공지능(AI) 활용 윤리원칙」 제정",
+      "author": "방송미디어통신위원회",
+      "publisher": "방송미디어통신위원회",
+      "date": "2026-12-09",
+      "type": "공식 정책·윤리원칙",
+      "url": "https://www.kmcc.go.kr/user.do;jsessionid=fniirL2grkRDFKO1S2ZoB2SDaB_ukA53ydxJ0VOT.servlet-aihgcldhome10?boardId=1113&boardSeq=69955&cp=1&dc=K0202&mode=view&nop=10&page=A02020000",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-30"
+    },
+    {
+      "id": "INS-049",
+      "category": "기관발표자료",
+      "title": "2026 잡지산업 실태조사 (국가승인통계)",
+      "author": "한국언론진흥재단",
+      "publisher": "한국언론진흥재단",
+      "date": "2026-12-28",
+      "type": "국가승인통계·조사보고서",
+      "url": "https://hannun.kpf.or.kr/library/2026-%EC%9E%A1%EC%A7%80%EC%82%B0%EC%97%85-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC-%EA%B5%AD%EA%B0%80%EC%8A%B9%EC%9D%B8%ED%86%B5%EA%B3%84/",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-30"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -954,6 +978,30 @@
       "url": "https://www.yna.co.kr/view/AKR20261209117500005",
       "areas": "학교교육·평생교육·주제별교육",
       "collectedOn": "2026-12-29"
+    },
+    {
+      "id": "ART-026",
+      "category": "기사목록",
+      "title": "AI로 만든 '가짜 현장영상' 뉴스에 못 쓴다…방송 윤리원칙 제정",
+      "author": "이민주",
+      "publisher": "뉴스1",
+      "date": "2026-12-09",
+      "type": "언론 보도·공식 정책 해설",
+      "url": "https://www.news1.kr/it-science/cc-newmedia/6381450",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-30"
+    },
+    {
+      "id": "ART-027",
+      "category": "기사목록",
+      "title": "AI 관여 뉴스, 독자는 ‘누가 확인했나’를 묻는다 (황용석)",
+      "author": "황용석",
+      "publisher": "한국언론진흥재단",
+      "date": "2026-12-24",
+      "type": "기관 발행 온라인 기사·미디어 해설",
+      "url": "https://hannun.kpf.or.kr/ai-%EA%B4%80%EC%97%AC-%EB%89%B4%EC%8A%A4-%EB%8F%85%EC%9E%90%EB%8A%94-%EB%88%84%EA%B0%80-%ED%99%95%EC%9D%B8%ED%96%88%EB%82%98%EB%A5%BC-%EB%AC%BB%EB%8A%94%EB%8B%A4-%ED%99%A9%EC%9A%A9/",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2026-12-30"
     }
   ]
 }
