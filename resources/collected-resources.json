@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·기사 및 최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
   "counts": {
     "문헌자료": 14,
-    "기관발표자료": 42,
-    "기사목록": 27
+    "기관발표자료": 43,
+    "기사목록": 28
   },
   "items": [
     {
@@ -680,6 +680,18 @@
       "collectedOn": "2026-12-30"
     },
     {
+      "id": "INS-050",
+      "category": "기관발표자료",
+      "title": "Integrating digital and AI challenges in the UPR process: Guidelines for strengthening stakeholder capacity for the increased inclusion of digital issues in the Universal Periodic Review",
+      "author": "Matthias C. Kettemann",
+      "publisher": "UNESCO",
+      "date": "2026-12-10",
+      "type": "국제기구 공식 정책·실무 가이드",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000400169",
+      "areas": "평생교육·주제별교육",
+      "collectedOn": "2026-12-31"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -1002,6 +1014,18 @@
       "url": "https://hannun.kpf.or.kr/ai-%EA%B4%80%EC%97%AC-%EB%89%B4%EC%8A%A4-%EB%8F%85%EC%9E%90%EB%8A%94-%EB%88%84%EA%B0%80-%ED%99%95%EC%9D%B8%ED%96%88%EB%82%98%EB%A5%BC-%EB%AC%BB%EB%8A%94%EB%8B%A4-%ED%99%A9%EC%9A%A9/",
       "areas": "학교교육·평생교육·주제별교육",
       "collectedOn": "2026-12-30"
+    },
+    {
+      "id": "ART-028",
+      "category": "기사목록",
+      "title": "UNESCO and IFLA advance dialogue on the future of access to information beyond 2030",
+      "author": "UNESCO",
+      "publisher": "UNESCO",
+      "date": "2026-12-21",
+      "type": "국제기구 온라인 기사·정책 해설",
+      "url": "https://www.unesco.org/en/articles/unesco-and-ifla-advance-dialogue-future-access-information-beyond-2030",
+      "areas": "평생교육·장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2026-12-31"
     }
   ]
 }
