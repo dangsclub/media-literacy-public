@@ -1,8 +1,8 @@
 # 초등학교 공통 기본안 교사용 배포 패키지
 
 - 파일: `초등_공통기본안_교사용.zip`
-- 크기: 30,736 bytes
-- SHA-256: `E69CF2BC4AB8661977BB427EEBE8A9E58D819DAF4D2D402468A5EABDBD75DD5E`
+- 크기: 33,038 bytes
+- SHA-256: `808BF6E0D3B535B3E0B7B924E9838E43B6B50AF73799A082401B9002C559EDEE`
 
 ## 포함 파일
 
@@ -12,6 +12,6 @@
 - `teacher/초등_공통기본안_평가자료.md`
 - `teacher/presentations/초등_공통기본안_1차시_수업용.pptx`
 
-PPTX는 16:9 비율의 22장 자료입니다. 슬라이드 수·순서·텍스트 구조와 ZIP 무결성을 확인했습니다. 이 실행 환경에서 시각 렌더링은 수행하지 않았으며, 교사 독립 검토·학교 파일럿·접근성 기기 검증도 수행하지 않았습니다.
+PPTX는 16:9 비율의 22장 자료입니다. 제목 계층, 수업 단계 배지, 카드 강조선, 하단 진행 표시를 공통 테마로 자동 적용했습니다. 슬라이드 수·순서·텍스트 구조와 ZIP 무결성을 확인했습니다. 이 실행 환경에서 시각 렌더링은 수행하지 않았으며, 교사 독립 검토·학교 파일럿·접근성 기기 검증도 수행하지 않았습니다.
 
-PPTX 재생성용 JavaScript 원본은 개발 저장소의 `school-education/presentations/elementary_common_basic_lesson_001.js`에 있습니다. 배포 ZIP에는 수업용 PPTX만 포함합니다.
+PPTX 재생성용 JavaScript와 공통 디자인 테마 원본은 개발 저장소의 `school-education/presentations/`에 있습니다. 배포 ZIP에는 수업용 PPTX만 포함합니다.
