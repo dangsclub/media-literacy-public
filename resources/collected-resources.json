@@ -2,11 +2,35 @@
   "updatedAt": "2027-01-01",
   "description": "미디어 리터러시 교육·연구 관련 공개 자료 목록입니다. 원문은 각 발행기관 또는 원출처에서 확인할 수 있습니다.",
   "counts": {
-    "문헌자료": 13,
+    "문헌자료": 15,
     "기관발표자료": 45,
     "기사목록": 29
   },
   "items": [
+    {
+      "id": "LIT-001",
+      "category": "문헌자료",
+      "title": "초·중등 미디어 리터러시 교육을 위한 프레임워크 연구",
+      "author": "연구진 확인 필요",
+      "publisher": "학술지명 확인 필요",
+      "date": "2024",
+      "type": "학술논문",
+      "url": "https://doi.org/10.25020/je.2024.44.1.89",
+      "areas": "학교교육·평생교육·장애인 미디어리터러시",
+      "collectedOn": "2026-12-02"
+    },
+    {
+      "id": "LIT-003",
+      "category": "문헌자료",
+      "title": "Promoting Media Literacy Among Older People: A Systematic Review",
+      "author": "Rasi P.; Vuojärvi H.; Rivinen S.",
+      "publisher": "Adult Education Quarterly",
+      "date": "2021",
+      "type": "학술논문",
+      "url": "https://doi.org/10.1177/0741713620923755",
+      "areas": "평생교육",
+      "collectedOn": "2026-12-02"
+    },
     {
       "id": "LIT-004",
       "category": "문헌자료",
@@ -162,17 +186,6 @@
       "url": "https://dcollection.korea.ac.kr/srch/popup/srchMetaViewPopup/000000308710",
       "areas": "학교교육·평생교육·주제별교육",
       "collectedOn": "2027-01-01"
-    },
-    {
-      "path": "sources/기관발표자료.csv",
-      "sha": "f53ff80ed8eefb813b0ccc03df50f86605105f4e",
-      "rows": 51,
-      "valid": 45,
-      "latest": [
-        "INS-050",
-        "INS-051",
-        "INS-052"
-      ]
     },
     {
       "id": "INS-001",
