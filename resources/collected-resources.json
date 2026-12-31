@@ -1,36 +1,12 @@
 {
-  "updatedAt": "2026-12-31",
-  "description": "미디어 리터러시 프로젝트 관련 문헌·기관 발행자료·기사 및 최근 이슈의 원출처 링크 목록입니다. 원문은 각 발행기관 및 원출처에서 확인하세요.",
+  "updatedAt": "2027-01-01",
+  "description": "미디어 리터러시 교육·연구 관련 공개 자료 목록입니다. 원문은 각 발행기관 또는 원출처에서 확인할 수 있습니다.",
   "counts": {
-    "문헌자료": 14,
-    "기관발표자료": 43,
-    "기사목록": 28
+    "문헌자료": 13,
+    "기관발표자료": 45,
+    "기사목록": 29
   },
   "items": [
-    {
-      "id": "LIT-001",
-      "category": "문헌자료",
-      "title": "초·중등 미디어 리터러시 교육을 위한 프레임워크 연구",
-      "author": "연구진 확인 필요",
-      "publisher": "학술지명 확인 필요",
-      "date": "2024",
-      "type": "학술논문",
-      "url": "https://doi.org/10.25020/je.2024.44.1.89",
-      "areas": "학교교육·평생교육·장애인 미디어리터러시",
-      "collectedOn": "2026-12-02"
-    },
-    {
-      "id": "LIT-003",
-      "category": "문헌자료",
-      "title": "Promoting Media Literacy Among Older People: A Systematic Review",
-      "author": "Rasi P.; Vuojärvi H.; Rivinen S.",
-      "publisher": "Adult Education Quarterly",
-      "date": "2021",
-      "type": "학술논문",
-      "url": "https://doi.org/10.1177/0741713620923755",
-      "areas": "평생교육",
-      "collectedOn": "2026-12-02"
-    },
     {
       "id": "LIT-004",
       "category": "문헌자료",
@@ -174,6 +150,29 @@
       "url": "https://doi.org/10.3390/journalmedia7040260",
       "areas": "학교교육·주제별교육",
       "collectedOn": "2026-12-29"
+    },
+    {
+      "id": "LIT-023",
+      "category": "문헌자료",
+      "title": "한국의 국가 수준 미디어 리터러시 역량 강화 방안: 정책 및 주도기관의 역할을 중심으로",
+      "author": "김영은",
+      "publisher": "고려대학교 대학원",
+      "date": "2026-02",
+      "type": "박사학위논문",
+      "url": "https://dcollection.korea.ac.kr/srch/popup/srchMetaViewPopup/000000308710",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2027-01-01"
+    },
+    {
+      "path": "sources/기관발표자료.csv",
+      "sha": "f53ff80ed8eefb813b0ccc03df50f86605105f4e",
+      "rows": 51,
+      "valid": 45,
+      "latest": [
+        "INS-050",
+        "INS-051",
+        "INS-052"
+      ]
     },
     {
       "id": "INS-001",
@@ -692,6 +691,30 @@
       "collectedOn": "2026-12-31"
     },
     {
+      "id": "INS-051",
+      "category": "기관발표자료",
+      "title": "2nd Phase of the Media Literacy Education in the Digital Age",
+      "author": "Ministry of Education",
+      "publisher": "Ministry of Education, Taiwan",
+      "date": "2026-12-29",
+      "type": "미디어 리터러시 중기 정책계획",
+      "url": "https://english.moe.gov.tw/cp-48-40340-7e737-1.html",
+      "areas": "학교교육·평생교육·주제별교육",
+      "collectedOn": "2027-01-01"
+    },
+    {
+      "id": "INS-052",
+      "category": "기관발표자료",
+      "title": "A Safe, Informed Digital Nation: Government’s Media Literacy Action Plan (2026-2029)",
+      "author": "UK Government; Department for Science, Innovation and Technology; Department for Culture, Media and Sport; Department for Education",
+      "publisher": "UK Government",
+      "date": "2026-03-16",
+      "type": "정부 미디어 리터러시 행동계획",
+      "url": "https://www.gov.uk/government/publications/a-safe-informed-digital-nation/a-safe-informed-digital-nation",
+      "areas": "학교교육·평생교육·장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2027-01-01"
+    },
+    {
       "id": "ART-001",
       "category": "기사목록",
       "title": "2025 언론수용자 조사 주요 결과",
@@ -1026,6 +1049,18 @@
       "url": "https://www.unesco.org/en/articles/unesco-and-ifla-advance-dialogue-future-access-information-beyond-2030",
       "areas": "평생교육·장애인 미디어리터러시·주제별교육",
       "collectedOn": "2026-12-31"
+    },
+    {
+      "id": "ART-029",
+      "category": "기사목록",
+      "title": "From slopaganda to voice clones, AI fakes get sharper in 2027",
+      "author": "Komsan Jandamit",
+      "publisher": "Thai PBS Verify",
+      "date": "2026-12-30",
+      "type": "공영방송 팩트체크 부문 온라인 인터뷰·해설",
+      "url": "https://www.thaipbs.or.th/verify/en/article/content/20160",
+      "areas": "학교교육·평생교육·장애인 미디어리터러시·주제별교육",
+      "collectedOn": "2027-01-01"
     }
   ]
 }
