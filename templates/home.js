@@ -5,9 +5,37 @@
   window.SiteTemplates.home = (data, config) => {
     const hero = data.hero || {};
     const footer = config.footer || {};
+    const featuredVideo = data.featuredVideo || {};
+    const playlistId = String(featuredVideo.playlistId || '').trim();
+    const motionQuery = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    const prefersReducedMotion = Boolean(motionQuery && motionQuery.matches);
+    const autoplay = prefersReducedMotion ? 0 : 1;
+    const heroGraphic = `
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="orbit-core"><span>ML</span><small>MEDIA<br> LITERACY</small></div>
+      <span class="orbit-node node-one">01<br><b>READ</b></span>
+      <span class="orbit-node node-two">02<br><b>THINK</b></span>
+      <span class="orbit-node node-three">03<br><b>CREATE</b></span>
+      <p class="art-caption">${esc(hero.visualLabel)}</p>`;
+    const heroVideo = playlistId ? `
+      <div class="home-hero-video">
+        <iframe
+          title="${esc(featuredVideo.title || '미디어 리터러시 추천 영상 재생목록')}"
+          src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(playlistId)}&autoplay=${autoplay}&mute=1&controls=1&rel=0&playsinline=1"
+          allow="autoplay; encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          loading="lazy"
+          allowfullscreen></iframe>
+        <div class="home-hero-video-caption">
+          <p>${prefersReducedMotion
+            ? '동작 줄이기 설정에 따라 자동 재생하지 않습니다. 재생 버튼을 누르세요.'
+            : '음소거 자동 재생을 시도합니다. 소리·일시정지는 플레이어에서 조절하세요.'}</p>
+          <a href="${esc(featuredVideo.href || '/library/recommendations.html')}">추천 영상 목록 보기 ↗</a>
+        </div>
+      </div>` : '';
     return `
       <section class="home-hero">
-        <div class="home-hero-inner">
+        <div class="home-hero-inner${playlistId ? ' home-hero-with-video' : ''}">
           <div class="home-hero-copy">
             <div class="visitor-context" id="visitor-context" aria-live="polite"><span id="visitor-greeting">오늘도 미디어를 제대로 들여다보는 하루</span><span class="visitor-context-divider">·</span><time id="visitor-date"></time><span class="visitor-context-divider">·</span><span id="visitor-weather">날씨 정보는 위치 권한을 허용하면 표시됩니다</span></div>
             <p class="home-eyebrow">${esc(hero.eyebrow)}</p>
@@ -18,13 +46,9 @@
               <a class="button button-ghost" href="${esc(hero.secondary.href)}">${esc(hero.secondary.label)}</a>
             </div>
           </div>
+          ${heroVideo}
           <div class="home-hero-art" aria-label="연구, 학습, 참여를 상징하는 그래픽">
-            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-            <div class="orbit-core"><span>ML</span><small>MEDIA<br> LITERACY</small></div>
-            <span class="orbit-node node-one">01<br><b>READ</b></span>
-            <span class="orbit-node node-two">02<br><b>THINK</b></span>
-            <span class="orbit-node node-three">03<br><b>CREATE</b></span>
-            <p class="art-caption">${esc(hero.visualLabel)}</p>
+            ${heroGraphic}
           </div>
         </div>
         <div class="hero-bottomline"><span>공통 프레임워크</span><strong>3영역 · 15개 요소</strong><span>수용하기　 생산하기　 살아가기</span></div>

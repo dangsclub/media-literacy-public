@@ -18,6 +18,12 @@
     "title": "필요한 자료를 목적에 맞게 찾아보세요",
     "description": "공식 자료와 연구문헌, 큐레이터가 모은 공개 영상을 교육 분야와 목적에 맞게 살펴보세요."
   },
+  "featuredVideo": {
+    "playlistId": "PLNXE-sOmrqhE",
+    "title": "마당미디어 추천 | 미디어 리터러시 모음",
+    "description": "미디어 리터러시와 콘텐츠 리터러시 관련 공개 영상을 큐레이션한 재생목록입니다.",
+    "href": "/library/recommendations.html"
+  },
   "categories": [
     {
       "number": "01",
