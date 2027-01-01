@@ -35,6 +35,7 @@
         </div>
       </section>` : '';
     return `
+      ${videoSection}
       <section class="home-hero">
         <div class="home-hero-inner">
           <div class="home-hero-copy">
@@ -58,7 +59,6 @@
         </div>
         <div class="hero-bottomline"><span>공통 프레임워크</span><strong>3영역 · 15개 요소</strong><span>수용하기　 생산하기　 살아가기</span></div>
       </section>
-      ${videoSection}
       <section class="home-section home-categories" data-reveal>
         <div class="section-intro"><div><p class="section-eyebrow">${esc(data.intro.eyebrow)}</p><h2>${esc(data.intro.title)}</h2></div><p>${esc(data.intro.description)}</p></div>
         <div class="category-grid">${(data.categories||[]).map((c)=>`
