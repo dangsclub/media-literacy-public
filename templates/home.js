@@ -45,8 +45,8 @@
               <a class="button button-primary" href="${esc(hero.primary.href)}">${esc(hero.primary.label)} <span aria-hidden="true">↗</span></a>
               <a class="button button-ghost" href="${esc(hero.secondary.href)}">${esc(hero.secondary.label)}</a>
             </div>
-            ${heroVideo}
           </div>
+          ${heroVideo}
           <div class="home-hero-art" aria-label="연구, 학습, 참여를 상징하는 그래픽">
             ${heroGraphic}
           </div>
