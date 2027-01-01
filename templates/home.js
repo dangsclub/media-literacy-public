@@ -10,7 +10,14 @@
     const motionQuery = window.matchMedia?.('(prefers-reduced-motion: reduce)');
     const prefersReducedMotion = Boolean(motionQuery && motionQuery.matches);
     const autoplay = prefersReducedMotion ? 0 : 1;
-    const heroVisual = playlistId ? `
+    const heroGraphic = `
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="orbit-core"><span>ML</span><small>MEDIA<br> LITERACY</small></div>
+      <span class="orbit-node node-one">01<br><b>READ</b></span>
+      <span class="orbit-node node-two">02<br><b>THINK</b></span>
+      <span class="orbit-node node-three">03<br><b>CREATE</b></span>
+      <p class="art-caption">${esc(hero.visualLabel)}</p>`;
+    const heroVideo = playlistId ? `
       <div class="home-hero-video">
         <iframe
           title="${esc(featuredVideo.title || '미디어 리터러시 추천 영상 재생목록')}"
@@ -25,15 +32,7 @@
             : '음소거 자동 재생을 시도합니다. 소리·일시정지는 플레이어에서 조절하세요.'}</p>
           <a href="${esc(featuredVideo.href || '/library/recommendations.html')}">추천 영상 목록 보기 ↗</a>
         </div>
-      </div>` : `
-      <div aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="orbit-core"><span>ML</span><small>MEDIA<br> LITERACY</small></div>
-        <span class="orbit-node node-one">01<br><b>READ</b></span>
-        <span class="orbit-node node-two">02<br><b>THINK</b></span>
-        <span class="orbit-node node-three">03<br><b>CREATE</b></span>
-        <p class="art-caption">${esc(hero.visualLabel)}</p>
-      </div>`;
+      </div>` : '';
     return `
       <section class="home-hero">
         <div class="home-hero-inner">
@@ -47,7 +46,10 @@
               <a class="button button-ghost" href="${esc(hero.secondary.href)}">${esc(hero.secondary.label)}</a>
             </div>
           </div>
-          <div class="home-hero-art">${heroVisual}</div>
+          <div class="home-hero-art" aria-label="연구, 학습, 참여를 상징하는 그래픽">
+            ${heroGraphic}
+          </div>
+          ${heroVideo}
         </div>
         <div class="hero-bottomline"><span>공통 프레임워크</span><strong>3영역 · 15개 요소</strong><span>수용하기　 생산하기　 살아가기</span></div>
       </section>
