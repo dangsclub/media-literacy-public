@@ -31,12 +31,13 @@ try{
   article.innerHTML='<h3><a href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">'+esc(item.title)+'</a></h3>'+
    '<p class="resource-meta">'+[item.author,item.publisher,item.date,item.type].filter(Boolean).map(esc).join(' · ')+'<br>관련 분야: '+esc(item.areas||'정보 없음')+'</p>'+
    '<span class="resource-status">정기수집자료 통합</span>'+
+   (item.note?'<p class="resource-note">'+esc(item.note)+'</p>':'')+
    '<a class="resource-link" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">원문·기관 페이지 열기 ↗</a>';
   unique.push(article);
  });
  const section=document.createElement('section');
  section.className='resource-group';
- const heading=category==='문헌자료'?'연구문헌 통합 목록':category==='기관발표자료'?'기관 발행자료 통합 목록':'기사 및 최근 이슈 통합 목록';
+ const heading=category==='문헌자료'?'연구문헌 통합 목록':category==='기관발표자료'?'기관 발행자료 통합 목록':category==='추천영상'?'추천 영상':'기사 및 최근 이슈 통합 목록';
  section.innerHTML='<h2>'+heading+' <small>('+unique.length+')</small></h2><div class="resource-list"></div>';
  const list=section.querySelector('.resource-list');
  unique.forEach(card=>list.appendChild(card));
