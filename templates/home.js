@@ -10,32 +10,31 @@
     const motionQuery = window.matchMedia?.('(prefers-reduced-motion: reduce)');
     const prefersReducedMotion = Boolean(motionQuery && motionQuery.matches);
     const autoplay = prefersReducedMotion ? 0 : 1;
-    const videoSection = playlistId ? `
-      <section class="home-section home-video-section" aria-labelledby="home-video-title">
-        <div class="home-video-content">
-          <div class="home-video-copy">
-            <p class="section-eyebrow">FEATURED PLAYLIST</p>
-            <h2 id="home-video-title">추천 영상</h2>
-            <p>${esc(featuredVideo.description || '')}</p>
-            <p class="home-video-guidance">${prefersReducedMotion
-              ? '기기의 동작 줄이기 설정을 존중해 자동 재생하지 않습니다. 플레이어의 재생 버튼으로 시작할 수 있습니다.'
-              : '음소거 상태로 자동 재생을 시도합니다. 브라우저 정책에 따라 재생이 차단될 수 있습니다.'}</p>
-            <p class="home-video-rights">재생·일시 정지와 소리 켜기는 YouTube 플레이어 조작 버튼을 이용하세요. 영상별 공개·임베드 설정과 이용조건이 적용됩니다.</p>
-            <a class="home-video-link" href="${esc(featuredVideo.href || '/library/recommendations.html')}">추천 영상 목록 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="home-video-player">
-            <iframe
-              title="${esc(featuredVideo.title || '미디어 리터러시 추천 영상 재생목록')}"
-              src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(playlistId)}&autoplay=${autoplay}&mute=1&controls=1&rel=0&playsinline=1"
-              allow="autoplay; encrypted-media; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              loading="lazy"
-              allowfullscreen></iframe>
-          </div>
+    const heroVisual = playlistId ? `
+      <div class="home-hero-video">
+        <iframe
+          title="${esc(featuredVideo.title || '미디어 리터러시 추천 영상 재생목록')}"
+          src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(playlistId)}&autoplay=${autoplay}&mute=1&controls=1&rel=0&playsinline=1"
+          allow="autoplay; encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          loading="lazy"
+          allowfullscreen></iframe>
+        <div class="home-hero-video-caption">
+          <p>${prefersReducedMotion
+            ? '동작 줄이기 설정에 따라 자동 재생하지 않습니다. 재생 버튼을 누르세요.'
+            : '음소거 자동 재생을 시도합니다. 소리·일시정지는 플레이어에서 조절하세요.'}</p>
+          <a href="${esc(featuredVideo.href || '/library/recommendations.html')}">추천 영상 목록 보기 ↗</a>
         </div>
-      </section>` : '';
+      </div>` : `
+      <div aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit-core"><span>ML</span><small>MEDIA<br> LITERACY</small></div>
+        <span class="orbit-node node-one">01<br><b>READ</b></span>
+        <span class="orbit-node node-two">02<br><b>THINK</b></span>
+        <span class="orbit-node node-three">03<br><b>CREATE</b></span>
+        <p class="art-caption">${esc(hero.visualLabel)}</p>
+      </div>`;
     return `
-      ${videoSection}
       <section class="home-hero">
         <div class="home-hero-inner">
           <div class="home-hero-copy">
@@ -48,14 +47,7 @@
               <a class="button button-ghost" href="${esc(hero.secondary.href)}">${esc(hero.secondary.label)}</a>
             </div>
           </div>
-          <div class="home-hero-art" aria-label="연구, 학습, 참여를 상징하는 그래픽">
-            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-            <div class="orbit-core"><span>ML</span><small>MEDIA<br> LITERACY</small></div>
-            <span class="orbit-node node-one">01<br><b>READ</b></span>
-            <span class="orbit-node node-two">02<br><b>THINK</b></span>
-            <span class="orbit-node node-three">03<br><b>CREATE</b></span>
-            <p class="art-caption">${esc(hero.visualLabel)}</p>
-          </div>
+          <div class="home-hero-art">${heroVisual}</div>
         </div>
         <div class="hero-bottomline"><span>공통 프레임워크</span><strong>3영역 · 15개 요소</strong><span>수용하기　 생산하기　 살아가기</span></div>
       </section>
