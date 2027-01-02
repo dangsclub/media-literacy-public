@@ -47,12 +47,12 @@
                 <a class="button button-ghost" href="${esc(hero.secondary.href)}">${esc(hero.secondary.label)}</a>
               </div>
             </div>
-            ${heroVideo}
           </div>
           <div class="home-hero-art">
             <div class="home-hero-illustration" role="group" aria-label="연구, 학습, 참여를 상징하는 그래픽">
               ${heroGraphic}
             </div>
+            ${heroVideo}
           </div>
         </div>
         <div class="hero-bottomline"><span>공통 프레임워크</span><strong>3영역 · 15개 요소</strong><span>수용하기　 생산하기　 살아가기</span></div>
