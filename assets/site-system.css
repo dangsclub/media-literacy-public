@@ -492,9 +492,7 @@ body {
   width: 84px;
   height: 84px;
 }
-.home-hero-with-video{
-  left: -40px; /* 왼쪽으로 이동*/
-}
+
 /* ========== 8. 영상 상자 ========== */
 .home-hero-video {
   /* 위치 */
