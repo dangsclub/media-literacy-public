@@ -537,6 +537,10 @@ body {
   text-underline-offset: 3px;
 }
 
+.home-hero-with-video .home-hero-video {
+  left: -40px;
+}
+
 /* ========== 9. 카테고리 카드, 주제 카드, 진행 단계, 푸터 ========== */
 .category-grid {
   display: grid;
