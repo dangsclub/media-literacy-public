@@ -89,7 +89,7 @@
       let banner = document.getElementById('daily-feature');
       if (!banner) {
         banner = document.createElement('a'); banner.id = 'daily-feature'; banner.className = 'daily-feature';
-        const context = document.querySelector('.home-hero-copy');
+        const context = document.querySelector('.home-hero-copy-content') || document.querySelector('.home-hero-copy');
         if (context) context.insertBefore(banner, context.querySelector('.home-eyebrow'));
       }
       if (special) {
