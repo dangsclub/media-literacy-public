@@ -28,8 +28,8 @@
           allowfullscreen></iframe>
         <div class="home-hero-video-caption">
           <p>${prefersReducedMotion
-            ? '동작 줄이기 설정에 따라 자동 재생하지 않습니다. 재생 버튼을 누르세요.'
-            : '음소거 자동 재생을 시도합니다. 소리·일시정지는 플레이어에서 조절하세요.'}</p>
+            ? '동작 줄이기 설정으로 자동 재생하지 않습니다.'
+            : '음소거 재생 · 재생과 소리는 플레이어에서 조절하세요.'}</p>
           <a href="${esc(featuredVideo.href || '/library/recommendations.html')}">추천 영상 목록 보기 ↗</a>
         </div>
       </div>` : '';
@@ -46,9 +46,11 @@
               <a class="button button-ghost" href="${esc(hero.secondary.href)}">${esc(hero.secondary.label)}</a>
             </div>
           </div>
-          ${heroVideo}
-          <div class="home-hero-art" aria-label="연구, 학습, 참여를 상징하는 그래픽">
-            ${heroGraphic}
+          <div class="home-hero-art">
+            <div class="home-hero-illustration" role="group" aria-label="연구, 학습, 참여를 상징하는 그래픽">
+              ${heroGraphic}
+            </div>
+            ${heroVideo}
           </div>
         </div>
         <div class="hero-bottomline"><span>공통 프레임워크</span><strong>3영역 · 15개 요소</strong><span>수용하기　 생산하기　 살아가기</span></div>
