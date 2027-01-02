@@ -499,7 +499,7 @@ body {
   position: relative;
   align-self: start; /* 세로: 위쪽 정렬 */
   justify-self: center; /* 가로: 가운데. 왼쪽 끝은 start (1140px 이하는 11번도 수정) */
-  left: -40px; /* 왼쪽으로 이동*/
+
   /* 크기와 여백 */
   box-sizing: border-box;
   width: min(100%,300px);
