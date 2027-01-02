@@ -541,6 +541,18 @@ body {
   left: -40px;
 }
 
+@media (min-width: 1400px) {
+  .home-hero-with-video .home-hero-video {
+    position: absolute;
+    top: 50%;
+    left: calc(600px + clamp(0px, calc(23.75vw - 225px), 216px) / 2);
+    transform: translate(-50%, -50%);
+    width: 250px;
+    margin: 0;
+    z-index: 3;
+  }
+}
+
 /* ========== 9. 카테고리 카드, 주제 카드, 진행 단계, 푸터 ========== */
 .category-grid {
   display: grid;
